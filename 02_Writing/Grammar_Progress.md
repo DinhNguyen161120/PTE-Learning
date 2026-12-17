@@ -34,3 +34,9 @@
 
 - **3/4**. Ngữ pháp **1/2**, nội dung **2/2**. Giữ đủ hai quan điểm và nêu lập trường trong hai câu.
 - Ôn **in class / in classrooms** và **allow + người + to V**. Có thể dùng **allow + danh từ**, chẳng hạn **allow smartphone use**.
+
+## Ôn sau bài 10-04 (17/12/2026)
+
+- Đúng **2/2 cấu trúc trọng tâm** ở bài dịch ngắn. Dùng đúng **allow students to use**, **be allowed to use** và **in class**.
+- Khi nói chung, dùng **Schools should allow**. Dùng **The school** nếu đang nói về một trường cụ thể.
+- Tiếp theo viết hai câu mở bài với đề mới về đồng phục. [Bài 10-05](Exercises/10-05.md) chưa nộp.
