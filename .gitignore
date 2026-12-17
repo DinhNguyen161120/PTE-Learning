@@ -1,0 +1,31 @@
+# Personal study records and source files
+/STUDENT_PROFILE.md
+/CURRENT_STATUS.md
+/LEARNING_HISTORY.md
+/10_Chat_History/
+/08_Reports/
+/99_Archive/
+/02_Writing/Writing_History.md
+/01_Speaking/Speaking_History.md
+/01_Speaking/Describe_Image/
+/06_Study_Plans/Daily/
+/06_Study_Plans/Daily_Study.csv
+/07_Tests/
+
+# Audio and generated tracker data
+*.wav
+*.mp3
+*.m4a
+*.pdf
+*.xlsx
+/tools/data.js
+/tools/dashboard-local-data.js
+
+# Local system files and credentials
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+node_modules/
