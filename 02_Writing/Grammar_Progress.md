@@ -6,5 +6,10 @@
 
 ## Bắt đầu phần Introduction (Buổi 10)
 - Buổi 9, bài 21 vẫn chưa nộp; bài 20 đạt 6/8, chưa đạt ngưỡng PEEL 7/8.
-- Đã giới thiệu cách viết mở bài gồm paraphrase và thesis statement. Bài 10-01 là bài làm quen; chưa nộp, chưa chấm.
+- Đã giới thiệu cách viết mở bài gồm paraphrase và thesis statement. Bài 10-01 đã nộp và chấm.
 - Tiếp tục kiểm tra hòa hợp chủ vị, modal + V1, sở hữu cách số nhiều, chính tả và tránh lặp ý. Không đánh dấu hoàn thành PEEL khi chưa đạt yêu cầu.
+
+## Buổi 10 · Sau bài 1 (17/12/2026)
+- Introduction về Online Learning: **2,5/4** (ngữ pháp 1/2; nội dung 1,5/2). Quan điểm rõ, câu thesis đúng.
+- Luyện **be + more + adjective + than + N**, phân biệt **effective/effectively/effectiveness** và dùng **discuss + tân ngữ**. Viết hai câu thay vì thêm câu giới thiệu nội dung bài.
+- Bài tiếp theo: 10-02, Introduction về Online Communication; mục tiêu 4/4.
