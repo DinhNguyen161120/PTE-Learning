@@ -46,3 +46,9 @@
 - **2,5/4**. Ngữ pháp **1/2**, nội dung **1,5/2**. Đủ hai câu, dùng while đúng và nêu rõ lập trường.
 - Dùng **choose what they wear** để giữ đúng nghĩa của đề. Ôn **want + người + to V**, **when they go to school** và **wear uniforms / wear a uniform**.
 - Viết lại bài 10-05 trong hai câu.
+
+## Buổi 10 · Bài 5, lượt 2 (17/12/2026)
+
+- **2,5/4**. Ngữ pháp **1/2**, nội dung **1,5/2**. Đã sửa hai mẫu want và when của lượt 1.
+- Ôn **schools should require students to wear uniforms** và **students should be required to wear uniforms**. Lỗi **wear uniform** còn lặp lại.
+- Trong câu diễn đạt lại đề, viết rõ **be free to choose what they wear**. Lập trường ủng hộ quyền chọn trang phục phù hợp với đề.
