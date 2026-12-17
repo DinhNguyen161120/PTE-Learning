@@ -1,0 +1,40 @@
+<!doctype html><html lang=vi><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>PTE Learning</title>
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}body{color:#173b44;background:#f4f4ee;margin:auto;padding:32px 5%;max-width:1170px;font:16px/1.5 system-ui}header,footer,.bar{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}a{color:#146963;text-underline-offset:4px}header a{background:#134340;color:white;padding:10px 18px;border-radius:40px;text-decoration:none}main{display:grid;grid-template-columns:1.45fr 1fr;gap:18px;margin:26px 0}section{min-width:0;background:white;padding:26px;border-radius:22px}section:nth-child(2){background:#143f42;color:white}h1{font-size:clamp(30px,5vw,54px);letter-spacing:-.045em;margin:25px 0 0}h2{font-size:21px;margin:0 0 12px}small{font-size:13px;opacity:.85}b{font-weight:650}label{display:flex;gap:14px;align-items:center;padding:14px 0;border-top:1px solid #dae6e3;cursor:pointer}input{width:20px;height:20px;accent-color:#1b766b;flex:none}label:has(:checked){opacity:.5}audio{width:100%;height:38px;margin:6px 0 14px}progress{accent-color:#198071;width:100%}i{display:block;background:#315a5c;height:7px;margin:6px 0 14px;border-radius:6px}em{display:block;height:100%;background:#a6e4c1;border-radius:6px}strong{font-size:44px;color:#bceec9}select,button{font:inherit;color:inherit;padding:5px 10px;border-radius:9px;background:white;border:1px solid #ccd9d2}p{margin:6px 0 16px}details{border-top:1px solid #dae6e3;padding:9px 0}summary{cursor:pointer}footer{justify-content:flex-start}@media(max-width:760px){main{grid-template-columns:1fr}section{padding:20px}}
+</style>
+<header><b>PTE ACADEMIC</b><a data-local hidden href="PTE_Tracker.xlsx">Mở bảng Excel ↗</a></header>
+<h1>Ôn PTE Academic</h1>
+<main id="study-resources">
+<section><h2>Bài luyện Writing</h2>
+<p><a href="02_Writing/Exercises/09-21.md">Bài 21 · Online Learning</a></p>
+<p><a href="02_Writing/Exercises/09-16.md">Ôn hòa hợp chủ vị và mạo từ</a></p>
+</section>
+<section><h2>Kế hoạch và từ vựng</h2>
+<p><a style="color:#bceec9" href="06_Study_Plans/Weekly_Schedule.md">Lịch luyện mẫu</a></p>
+<p><a style="color:#bceec9" href="05_Vocabulary/Vocabulary.csv">Từ vựng Read Aloud</a></p>
+</section>
+</main>
+<main id="local-dashboard" data-local hidden><section><div class=bar><h2>Kế hoạch học</h2><select id=days aria-label="Ngày học"></select></div><progress id=meter></progress><p id=statusText></p><div id=tasks></div><small>Dấu tích lưu trong trình duyệt trên máy này.</small></section>
+<section><h2>Điểm thi Pearson</h2><div id=scores></div><small>Mốc tham chiếu từ kỳ thi trước. Cần bài thi thử mới để đánh giá trình độ hiện tại.</small></section>
+<section><h2>Nghe lại bài đọc</h2><div id=clips></div><a href="01_Speaking/Speaking_History.md">Xem nhận xét từng bài</a></section>
+<section><h2>Ôn từ và cấu trúc</h2><div id=words></div><p><a href="02_Writing/Exercises/09-21.md">Luyện viết · Buổi 9, bài 21</a></p><details><summary>Xem lỗi viết cần sửa</summary><div id=errors></div></details><details><summary>Số câu luyện trên APEUni</summary><p>Tháng 12/2026 · 8 ngày có dữ liệu</p><div id=history></div></details></section></main>
+<footer data-local hidden><a href="CURRENT_STATUS.md">Tiến độ</a><a href="06_Study_Plans/Daily/PTE-2026-12-17.ics">Lịch ngày 1</a><a href="02_Writing/Writing_History.md">Nhật ký Writing</a><a href="01_Speaking/Describe_Image/describe-image-dec-2026.md">75 đề Describe Image</a><a href="ROADMAP.md">Lộ trình</a></footer>
+<script src="tools/data.js"></script>
+<script src="tools/dashboard-local-data.js"></script><script>
+if (typeof db !== 'undefined') {
+document.getElementById('study-resources').hidden = true;
+for (const item of document.querySelectorAll('[data-local]')) item.hidden = false;
+const $=id=>document.getElementById(id),el=(id,tag,str)=>{let x=document.createElement(tag);x.textContent=str;$(id).append(x);return x},day=s=>s.split('-').reverse().join('/'),plan=db['Daily Study'].slice(2);
+for(let d of new Set(plan.map(r=>r[0])))el('days','option',day(d)).value=d;
+$('days').selectedIndex=$('days').options.length-1;
+function show(){let d=$('days').value,rows=plan.filter(r=>r[0]==d);$('tasks').replaceChildren();function count(){let n=$('tasks').querySelectorAll(':checked').length;$('meter').max=rows.length;$('meter').value=n;$('statusText').textContent=n+' / '+rows.length+' phiên hoàn thành · '+rows.reduce((a,r)=>a+Number(r[3]),0)+' phút dự kiến'}
+rows.forEach(r=>{let l=el('tasks','label',''),c=document.createElement('input'),k='dinh-pte-'+d+r[1];c.type='checkbox';c.checked=r[6]=='Hoàn thành';try{c.checked ||=localStorage.getItem(k)=='yes'}catch{}c.onchange=()=>{count();try{localStorage.setItem(k,c.checked?'yes':'no')}catch{}};let s=document.createElement('span'),b=document.createElement('b');b.textContent=r[1]+'　'+r[2];s.append(b,document.createElement('br'),r[4]);l.append(c,s)});count()}
+$('days').onchange=show;show();
+let p=db.Pearson.at(-1);el('scores','small',day(p[0])+' · Overall');el('scores','div','').innerHTML='<strong>'+Number(p[2])+'</strong> / '+db.Dashboard[2][2]+' mục tiêu';
+p.slice(3).forEach((v,i)=>{el('scores','div',db.Pearson[1][i+3]+'　'+v+' / '+db.Dashboard[3+i][2]);let bar=el('scores','i',''),f=document.createElement('em');f.style.width=Math.min(100,v/db.Dashboard[3+i][2]*100)+'%';bar.append(f)});
+for(let [name,file] of (typeof dashboardLocal === 'undefined' ? [] : dashboardLocal.recordings)){el('clips','b',name);let a=el('clips','audio','');a.controls=true;a.src='01_Speaking/Recordings/'+file}
+for(let code of new Set(db.Vocabulary.slice(2).map(x=>x[2]))){let box=el('words','details',''),t=document.createElement('summary');t.textContent=code+' · '+db.Vocabulary.slice(2).filter(x=>x[2]==code).map(x=>x[0]).join(', ');box.append(t);for(let [v,ipa,k] of db.Vocabulary.slice(2))if(k===code)box.append(document.createElement('br'),v+' '+ipa)}
+for(let r of db['Error Bank'].slice(2))el('errors','p',r[0]+' → '+r[1]);
+for(let [d,n] of (typeof dashboardLocal === 'undefined' ? [] : dashboardLocal.activity)){el('history','div',d+'/12　'+n+' câu');el('history','i','').style.width=n/39*100+'%'}
+}
+</script></html>
