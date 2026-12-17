@@ -13,3 +13,8 @@
 - Introduction về Online Learning: **2,5/4** (ngữ pháp 1/2; nội dung 1,5/2). Quan điểm rõ, câu thesis đúng.
 - Luyện **be + more + adjective + than + N**, phân biệt **effective/effectively/effectiveness** và dùng **discuss + tân ngữ**. Viết hai câu thay vì thêm câu giới thiệu nội dung bài.
 - Bài tiếp theo: 10-02, Introduction về Online Communication; mục tiêu 4/4.
+
+## Buổi 10 · Sau bài 2 (17/12/2026)
+- Introduction về Online Communication: **3,5/4** (ngữ pháp 2/2, nội dung 1,5/2), tăng 1 điểm. Đúng cả hai câu, đúng so sánh hơn và từ loại, đủ hai câu, quan điểm rõ.
+- Chưa đạt 4/4 vì vẫn giữ nguyên mệnh đề chính của đề, cần paraphrase bằng thay đổi từ hoặc cấu trúc. Không có lỗi ngữ pháp mới; bài này không kiểm tra lại discuss + tân ngữ.
+- Bài tiếp theo: 10-03, Introduction về Mass Media, tập trung paraphrase; mục tiêu 4/4.
