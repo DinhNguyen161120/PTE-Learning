@@ -18,3 +18,8 @@
 - Introduction về Online Communication: **3,5/4** (ngữ pháp 2/2, nội dung 1,5/2), tăng 1 điểm. Đúng cả hai câu, đúng so sánh hơn và từ loại, đủ hai câu, quan điểm rõ.
 - Chưa đạt 4/4 vì vẫn giữ nguyên mệnh đề chính của đề, cần paraphrase bằng thay đổi từ hoặc cấu trúc. Không có lỗi ngữ pháp mới; bài này không kiểm tra lại discuss + tân ngữ.
 - Bài tiếp theo: 10-03, Introduction về Mass Media, tập trung paraphrase; mục tiêu 4/4.
+
+## Buổi 10 · Sau bài 3 (17/12/2026)
+- Introduction về Mass Media: **4/4** (ngữ pháp 2/2, nội dung 2/2). Đạt mục tiêu dạng Agree or Disagree; tiến bộ 2,5 → 3,5 → 4 trên thang 4 điểm.
+- Paraphrase đúng yêu cầu, so sánh hơn và media are đúng. Không có lỗi ngữ pháp mới. Có thể so sánh information in print media với information on social media để cân đối; traditional print media rộng hơn newspapers.
+- Tiếp theo: 10-04, Discuss Both Views and Give Your Opinion; viết hai câu mở bài, paraphrase hai quan điểm và nêu ý kiến. Mục tiêu 4/4. PEEL Buổi 9 vẫn chưa xác nhận đạt.
