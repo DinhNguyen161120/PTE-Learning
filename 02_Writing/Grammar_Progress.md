@@ -23,3 +23,9 @@
 - Introduction về Mass Media: **4/4** (ngữ pháp 2/2, nội dung 2/2). Đạt mục tiêu dạng Agree or Disagree; tiến bộ 2,5 → 3,5 → 4 trên thang 4 điểm.
 - Paraphrase đúng yêu cầu, so sánh hơn và media are đúng. Không có lỗi ngữ pháp mới. Có thể so sánh information in print media với information on social media để cân đối; traditional print media rộng hơn newspapers.
 - Tiếp theo: 10-04, Discuss Both Views and Give Your Opinion; viết hai câu mở bài, paraphrase hai quan điểm và nêu ý kiến. Mục tiêu 4/4. PEEL Buổi 9 vẫn chưa xác nhận đạt.
+
+## Buổi 10 · Sau bài 4 (17/12/2026)
+
+- Mở bài Discuss Both Views, lượt 1 đạt **2,5/4**. Ngữ pháp **2/2**, nội dung **0,5/2**.
+- Dùng while đúng. Khi paraphrase, kiểm tra đối tượng bị cấm. Đề đang nói về điện thoại.
+- Viết lại hai câu. Câu đầu giữ đủ hai quan điểm. Câu thứ hai nêu lập trường cụ thể. Bỏ câu thông báo sẽ thảo luận.
