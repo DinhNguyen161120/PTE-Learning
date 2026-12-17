@@ -29,3 +29,6 @@
 *.key
 __pycache__/
 node_modules/
+
+# Detailed personal dictation attempts
+/04_Listening/Write_From_Dictation/
