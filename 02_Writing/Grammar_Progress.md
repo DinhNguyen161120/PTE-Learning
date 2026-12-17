@@ -40,3 +40,9 @@
 - Đúng **2/2 cấu trúc trọng tâm** ở bài dịch ngắn. Dùng đúng **allow students to use**, **be allowed to use** và **in class**.
 - Khi nói chung, dùng **Schools should allow**. Dùng **The school** nếu đang nói về một trường cụ thể.
 - Tiếp theo viết hai câu mở bài với đề mới về đồng phục. [Bài 10-05](Exercises/10-05.md) chưa nộp.
+
+## Buổi 10 · Bài 5, lượt 1 (17/12/2026)
+
+- **2,5/4**. Ngữ pháp **1/2**, nội dung **1,5/2**. Đủ hai câu, dùng while đúng và nêu rõ lập trường.
+- Dùng **choose what they wear** để giữ đúng nghĩa của đề. Ôn **want + người + to V**, **when they go to school** và **wear uniforms / wear a uniform**.
+- Viết lại bài 10-05 trong hai câu.
