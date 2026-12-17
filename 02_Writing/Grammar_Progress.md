@@ -29,3 +29,8 @@
 - Mở bài Discuss Both Views, lượt 1 đạt **2,5/4**. Ngữ pháp **2/2**, nội dung **0,5/2**.
 - Dùng while đúng. Khi paraphrase, kiểm tra đối tượng bị cấm. Đề đang nói về điện thoại.
 - Viết lại hai câu. Câu đầu giữ đủ hai quan điểm. Câu thứ hai nêu lập trường cụ thể. Bỏ câu thông báo sẽ thảo luận.
+
+## Buổi 10 · Bài 4, lượt 2 (17/12/2026)
+
+- **3/4**. Ngữ pháp **1/2**, nội dung **2/2**. Giữ đủ hai quan điểm và nêu lập trường trong hai câu.
+- Ôn **in class / in classrooms** và **allow + người + to V**. Có thể dùng **allow + danh từ**, chẳng hạn **allow smartphone use**.
