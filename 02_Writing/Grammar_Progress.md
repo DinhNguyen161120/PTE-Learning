@@ -5,7 +5,7 @@
 Đình đã dùng đúng **concentrate on** trong bài 19. **They uses** và **can addicted** xuất hiện ở bài 19, còn các cấu trúc tương ứng được dùng đúng trong bài 20. Kiểm tra lại bằng đề mới trước khi xem là ổn định. Lỗi **students academic perfomance** ở bài 20 cần sửa thành **students' academic performance**. Khi nêu hai hành động trong ví dụ, dùng liên từ để nối chúng.
 
 ## Bắt đầu phần Introduction (Buổi 10)
-- Buổi 9, bài 21 vẫn chưa nộp; bài 20 đạt 6/8, chưa đạt ngưỡng PEEL 7/8.
+- Bài 20 đạt 6/8. Bài 21 lượt 1 đạt 5/8 ngày 20/12, còn phần viết lại.
 - Đã giới thiệu cách viết mở bài gồm paraphrase và thesis statement. Bài 10-01 đã nộp và chấm.
 - Tiếp tục kiểm tra hòa hợp chủ vị, modal + V1, sở hữu cách số nhiều, chính tả và tránh lặp ý. Không đánh dấu hoàn thành PEEL khi chưa đạt yêu cầu.
 
@@ -52,3 +52,9 @@
 - **2,5/4**. Ngữ pháp **1/2**, nội dung **1,5/2**. Đã sửa hai mẫu want và when của lượt 1.
 - Ôn **schools should require students to wear uniforms** và **students should be required to wear uniforms**. Lỗi **wear uniform** còn lặp lại.
 - Trong câu diễn đạt lại đề, viết rõ **be free to choose what they wear**. Lập trường ủng hộ quyền chọn trang phục phù hợp với đề.
+
+## Buổi 9 · Bài 21, lượt 1 (20/12/2026)
+
+- **5/8**. Ngữ pháp **2/4**, nội dung và từ vựng **3/4**. Độ dài phù hợp, có đủ ý PEEL. Ví dụ cần cho thấy một chi tiết bài học bị bỏ lỡ và hệ quả. Gộp ý lặp về mất tập trung vào phần giải thích.
+- Đã dùng đúng **concentrate on** và **can + động từ nguyên mẫu**. Cần ôn **have difficulty + V-ing**, danh từ không đếm được **information** và chủ ngữ **they** trong **when they study**.
+- Lượt sau viết lại 4 câu. Dùng **check messages** và nêu hệ quả bằng **students’ academic performance may decline**.
