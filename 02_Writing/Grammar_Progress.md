@@ -5,7 +5,7 @@
 Đình đã dùng đúng **concentrate on** trong bài 19. **They uses** và **can addicted** xuất hiện ở bài 19, còn các cấu trúc tương ứng được dùng đúng trong bài 20. Kiểm tra lại bằng đề mới trước khi xem là ổn định. Lỗi **students academic perfomance** ở bài 20 cần sửa thành **students' academic performance**. Khi nêu hai hành động trong ví dụ, dùng liên từ để nối chúng.
 
 ## Bắt đầu phần Introduction (Buổi 10)
-- Bài 20 đạt 6/8. Bài 21 lượt 1 đạt 5/8 ngày 20/12, còn phần viết lại.
+- Bài 20 đạt 6/8. Bài 21 đạt 5/8 ở lượt 1 và 5,5/8 ở lượt 2 ngày 20/12.
 - Đã giới thiệu cách viết mở bài gồm paraphrase và thesis statement. Bài 10-01 đã nộp và chấm.
 - Tiếp tục kiểm tra hòa hợp chủ vị, modal + V1, sở hữu cách số nhiều, chính tả và tránh lặp ý. Không đánh dấu hoàn thành PEEL khi chưa đạt yêu cầu.
 
@@ -58,3 +58,8 @@
 - **5/8**. Ngữ pháp **2/4**, nội dung và từ vựng **3/4**. Độ dài phù hợp, có đủ ý PEEL. Ví dụ cần cho thấy một chi tiết bài học bị bỏ lỡ và hệ quả. Gộp ý lặp về mất tập trung vào phần giải thích.
 - Đã dùng đúng **concentrate on** và **can + động từ nguyên mẫu**. Cần ôn **have difficulty + V-ing**, danh từ không đếm được **information** và chủ ngữ **they** trong **when they study**.
 - Lượt sau viết lại 4 câu. Dùng **check messages** và nêu hệ quả bằng **students’ academic performance may decline**.
+
+## Buổi 9 · Bài 21, lượt 2 (20/12/2026)
+
+- **5,5/8**. Ngữ pháp **2,5/4**, nội dung và từ vựng **3/4**. Đã dùng đúng **have difficulty concentrating on**. Ý hậu quả rõ hơn nhưng ví dụ vẫn cần nói học sinh bỏ lỡ phần hướng dẫn nào và ảnh hưởng tới việc làm bài.
+- Ôn **can be distracted by**, **lead to + danh từ/V-ing** và **their academic performance**. Có thể dùng **miss part of the lesson** để diễn đạt bỏ lỡ nội dung bài.
