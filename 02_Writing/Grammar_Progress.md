@@ -70,3 +70,8 @@
 - Cần kiểm tra lại giới từ trước khi viết PEEL.
 
 - Củng cố 21/12: 3/3 (ChatGPT), chọn đúng by, on, because of. Đạt điều kiện viết lại PEEL; cần kiểm tra vận dụng tự viết.
+
+## Buổi 9 · Bài 21 · Lượt 3 (21/12/2026)
+
+- ChatGPT: 6,5/8 (ngữ pháp 3,5/4; nội dung và từ vựng 3/4). 50 từ, 4 câu. Lỗi: one of the main disadvantage → disadvantages. Đúng have difficulty concentrating on, can be distracted by, while studying, their academic performance và negatively affect.
+- Ví dụ mới chỉ nói nhận tin nhắn, chưa nêu kiểm tra tin nhắn và bỏ lỡ hướng dẫn. Cần tự viết lại ví dụ và củng cố one of + danh từ số nhiều. Chưa đạt 7/8.
