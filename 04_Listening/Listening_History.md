@@ -14,3 +14,6 @@ Hoàn tất 10/10 câu ôn: nhóm 2 #366 8/11; #1028 6/9; #1040 6/9; #1042 8/9; 
 
 ## 21/12/2026 – WFD mới 1/6
 #1234: APEUni 4/12 (33,3%), theo ảnh; số lượt nghe chưa xác nhận. Nhầm cells/sales, blocks/class, and plants/in lands; bỏ sót cụm are the most basic. Không xác nhận lỗi chính tả thuần túy.
+
+## 21/12/2026 – WFD #2468 (câu cũ ngoài nhóm 10)
+APEUni 1/10; ảnh lịch sử 20/06/2026: 9/10. Không tính vào 6 câu mới. Bỏ sót mixtures are defined as the; private park thay of chemically separate parts. Lỗi chính tả lịch sử seperate → separate. Số lượt nghe chưa xác nhận.
