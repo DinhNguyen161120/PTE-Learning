@@ -77,3 +77,5 @@
 - Ví dụ mới chỉ nói nhận tin nhắn, chưa nêu kiểm tra tin nhắn và bỏ lỡ hướng dẫn. Cần tự viết lại ví dụ và củng cố one of + danh từ số nhiều. Chưa đạt 7/8.
 
 - Kiểm tra cuối 21/12: 1/2 (ChatGPT). Đúng one of the main benefits. Ví dụ đã có chuỗi kiểm tra tin nhắn → bỏ lỡ hướng dẫn → khó hoàn thành bài tập. Lỗi from teacher → from their teachers; make them difficult completing → make it difficult for them to complete. Cần củng cố trước khi kết thúc bài.
+
+- Phản xạ ngữ pháp 21/12: 2/3 (ChatGPT). Đúng from their teachers và make it difficult to concentrate on their lessons (đúng ngữ pháp nhưng chưa dùng for students theo yêu cầu). Lỗi completing on → completing; assigments → assignments. Cần kiểm tra lại complete + N và make it difficult for someone to V.
