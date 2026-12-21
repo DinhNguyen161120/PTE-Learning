@@ -17,3 +17,6 @@ Hoàn tất 10/10 câu ôn: nhóm 2 #366 8/11; #1028 6/9; #1040 6/9; #1042 8/9; 
 
 ## 21/12/2026 – WFD #2468 (câu cũ ngoài nhóm 10)
 APEUni 1/10; ảnh lịch sử 20/06/2026: 9/10. Không tính vào 6 câu mới. Bỏ sót mixtures are defined as the; private park thay of chemically separate parts. Lỗi chính tả lịch sử seperate → separate. Số lượt nghe chưa xác nhận.
+
+## 21/12/2026 – WFD #1026 (tạm tính câu mới 2/6)
+APEUni 3/8 (37,5%); plays → is played; years → year; in → at; city → university. Chưa xác nhận số lượt nghe và lịch sử trước đó. Không có lỗi chính tả thuần túy.
