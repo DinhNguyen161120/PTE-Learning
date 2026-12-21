@@ -9,3 +9,5 @@ Hoàn thành 17 câu, mỗi câu một lượt. Kết quả luyện trên APEUni
 ## 21/12/2026 · WFD ôn (5/10 câu)
 
 Điểm APEUni theo ảnh: #468 8/9; #330 4/9; #294 7/19; #730 9/10; #930 9/11. Tổng 37/58 (63,8%). Số lượt nghe chưa xác nhận. Câu ôn không so sánh trực tiếp với câu mới. Ưu tiên #330 và #294; nguyên nhân nghe/nhớ/gõ chưa xác định.
+
+Hoàn tất 10/10 câu ôn: nhóm 2 #366 8/11; #1028 6/9; #1040 6/9; #1042 8/9; #1060 6/9. Nhóm 2: 34/47 (72,3%). Tổng ngày 71/105 (67,6%), nguồn APEUni qua ảnh; số lượt nghe chưa xác nhận. Chưa làm 6 câu mới.
