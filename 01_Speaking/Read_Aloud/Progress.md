@@ -17,3 +17,14 @@ Các điểm trên được ước lượng độc lập từ bản thu và ch�
 - **Russia** · Giữ âm đầu /ʌn/ trong *unusual*.
 - **Electricity Discoveries** · Ôn *Michael* /ˈmaɪkəl/ và nối *us‿all* trong *for us all*.
 - **Water** · Nối *revealed‿an* và luyện /æ/ trong *analysis* và *samples*. Thu lại câu cuối rồi nghe khi không nhìn chữ.
+
+## Ngày 21/12/2026 · RA1439 Vocal Learning
+
+Chấm lại cùng một bản thu dài 25,47 giây bằng cách nghe và đối chiếu với ảnh đề. Đây là một lượt luyện được gửi ngày 21/12. Đã biết kết quả APEUni của ngày 16/12, chưa có điểm máy cho lượt này.
+
+- **Độ trôi chảy 3/5** · Đọc liền nhiều cụm, không nghe thấy lặp hay đọc lại từ đầu. Ngắt khoảng 0,80 giây giữa *discovered* và *that*.
+- **Phát âm 2/5** · *Known* nghe gần *now*. Âm /v/ trong *lives* và cụm /ʃt/ cuối *published* chưa rõ.
+- **Nội dung** · Đọc cả ba câu. Nghe thấy thêm *the* trong *in Science*. Không tính những âm chưa rõ là từ bị bỏ.
+- **Lần luyện tiếp theo** · Giữ tốc độ hiện tại, luyện *is known for*, *their lives* và *published in Science / has discovered that starlings*.
+
+Điểm trên là nhận xét luyện tập theo từng tiêu chí. Không quy đổi sang điểm Speaking toàn bài.
