@@ -63,3 +63,8 @@
 
 - **5,5/8**. Ngữ pháp **2,5/4**, nội dung và từ vựng **3/4**. Đã dùng đúng **have difficulty concentrating on**. Ý hậu quả rõ hơn nhưng ví dụ vẫn cần nói học sinh bỏ lỡ phần hướng dẫn nào và ảnh hưởng tới việc làm bài.
 - Ôn **can be distracted by**, **lead to + danh từ/V-ing** và **their academic performance**. Có thể dùng **miss part of the lesson** để diễn đạt bỏ lỡ nội dung bài.
+
+## Buổi 9 · Bài 21 · Luyện dịch (21/12/2026)
+
+- ChatGPT chấm 1/2 câu đúng ngữ pháp. Câu 1: by → because of khi nêu nguyên nhân sau have difficulty; phân biệt be distracted by. Câu 2: đúng lead to + V-ing, cấu trúc song song và their academic performance; important instructions sát đề hơn important information.
+- Cần kiểm tra lại giới từ trước khi viết PEEL.
