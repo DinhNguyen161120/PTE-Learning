@@ -5,3 +5,7 @@ Ghi điểm lượt nghe đầu trước khi xem đáp án. Ôn các cụm sai b
 ## 17/12/2026 · WFD trưa
 
 Hoàn thành 17 câu, mỗi câu một lượt. Kết quả luyện trên APEUni đạt 76/171 từ (44,4%). Ôn lại vào 18/12 và làm câu mới vào 20/12.
+
+## 21/12/2026 · WFD ôn (5/10 câu)
+
+Điểm APEUni theo ảnh: #468 8/9; #330 4/9; #294 7/19; #730 9/10; #930 9/11. Tổng 37/58 (63,8%). Số lượt nghe chưa xác nhận. Câu ôn không so sánh trực tiếp với câu mới. Ưu tiên #330 và #294; nguyên nhân nghe/nhớ/gõ chưa xác định.
