@@ -26,3 +26,6 @@ APEUni 2/10 (20%); chỉ viết đúng digital revolution; bỏ sót 8 từ đ�
 
 ## 21/12/2026 – WFD #1065 (tạm tính câu mới 4/6)
 APEUni 4/10 (40%); The effected bussiness manager is still open the new idea → An effective business manager is always open to new ideas. Lỗi chính tả bussiness → business; số lượt nghe và lịch sử trước đó chưa xác nhận.
+
+## 21/12/2026 – WFD #1069 (tạm tính câu mới 5/6)
+APEUni 0/10; viết decades; người học báo không nhớ được câu. Luyện chia cụm Many diseases / that were once serious / have now been eradicated. Không xác nhận lỗi chính tả; số lượt nghe chưa xác nhận.
