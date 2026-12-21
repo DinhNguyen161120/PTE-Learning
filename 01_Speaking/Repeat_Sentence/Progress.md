@@ -22,3 +22,15 @@
 - Từ và cụm cần luyện: answering /ˈɑːnsərɪŋ/ (việc trả lời), such a complex question (một câu hỏi phức tạp như vậy), absolutely /ˈæbsəluːtli/ (hoàn toàn), impossible /ɪmˈpɒsəbəl/ (không thể).
 - Hai lượt RS #411 và #466 đã ghi nhận: trung bình 43/90; Content 1,9/3, Pronunciation 61/90, Fluency 59/90. Mẫu nhỏ chưa đại diện điểm Speaking. Bài #466 dài 14 từ so với 10 từ của #411; dấu hiệu cần kiểm tra thêm về ghi nhớ và tái hiện cả cụm. Ưu tiên nội dung, không kết luận lỗi phát âm từ ảnh.
 - Ôn +1, +3 và +7 ngày; ghi kết quả lượt ôn riêng.
+
+## 22/12/2026 · RS #616 — Insufficient mastery
+
+- Nguồn: ảnh kết quả APEUni RS V3.0 lúc 00:00; một lượt nộp được ghi nhận, tổng số lượt trước đó chưa rõ.
+- Total: **44/90**. Content: **2/3**. Pronunciation: **63/90**. Fluency: **55/90**.
+- Câu đề (9 từ): Hypothetically insufficient mastery in the areas slows future progress.
+- Nhận diện ứng dụng: Hypothetically insufficient mastery và slows bị gạch đỏ; in the areas và progress màu xanh, future màu vàng. Chưa có bản thu để xác nhận lỗi bỏ từ, ngắt nhịp hay lỗi nhận diện.
+- Nghĩa: Theo giả định, việc chưa nắm vững những lĩnh vực đó làm chậm sự tiến bộ trong tương lai.
+- Cụm ôn: Hypothetically / insufficient mastery in the areas / slows future progress. Có thể luyện nối từ cụm đầu ngắn đến cả câu. Nhớ động từ số ít slows đi với mastery.
+- Từ cần luyện: hypothetically /ˌhaɪpəˈθetɪkəli/, insufficient /ˌɪnsəˈfɪʃənt/, mastery /ˈmɑːstəri/, slows /sləʊz/, progress (danh từ) /ˈprəʊɡres/. IPA để ôn nhận diện, không phải lỗi phát âm đã xác nhận.
+- Tổng hợp ba lượt liên tiếp #411, #466 và #616 qua nửa đêm: Total trung bình 43,3/90; Content 1,93/3; Pronunciation 61,7/90; Fluency 57,7/90. Cả ba ảnh đều có cụm đầu bị gạch đỏ, kể cả đề ngắn 9 từ. Cần kiểm tra khả năng nhận diện từ đầu câu, ghi nhớ theo thứ tự và cả việc thu âm. Chưa có căn cứ kết luận nguyên nhân hoặc dự đoán điểm Speaking từ ba bài.
+- Ôn +1, +3 và +7 ngày; ghi lượt ôn riêng.
