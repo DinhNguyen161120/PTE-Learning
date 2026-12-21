@@ -34,3 +34,6 @@ Manydiseases that were once serious now eradicated. Chấm nội bộ 6/10 từ 
 
 ## 21/12/2026 – WFD #1071 (tạm tính câu mới 6/6)
 APEUni 6/9 (66,7%); thiếu us và without; number → numbers. Không có lỗi chính tả thuần túy. Tổng nhóm 6 câu tạm phân loại mới: 19/59 (32,2%); 10 câu ôn: 71/105; câu cũ ngoài nhóm #2468: 1/10. Tổng 17 câu: 91/174 (52,3%). Số lượt nghe và lịch sử trước đó của nhóm mới chưa xác nhận. Không cộng bài nhớ sau đọc.
+
+### 21/12/2026 – Phản xạ ngữ pháp WFD
+Bài điền từ 10 câu, chấm nội bộ 9/10, đạt mục tiêu 90%. Câu 8 be → been sau have now; củng cố modal + be + V3 và have/has + been + V3. Không phải điểm nghe APEUni; không có lỗi chính tả mới.
