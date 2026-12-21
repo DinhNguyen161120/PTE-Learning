@@ -23,3 +23,6 @@ APEUni 3/8 (37,5%); plays → is played; years → year; in → at; city → uni
 
 ## 21/12/2026 – WFD #745 (tạm tính câu mới 3/6)
 APEUni 2/10 (20%); chỉ viết đúng digital revolution; bỏ sót 8 từ đầu. Không có lỗi chính tả xác nhận. Số lượt nghe và lịch sử trước đó chưa xác nhận.
+
+## 21/12/2026 – WFD #1065 (tạm tính câu mới 4/6)
+APEUni 4/10 (40%); The effected bussiness manager is still open the new idea → An effective business manager is always open to new ideas. Lỗi chính tả bussiness → business; số lượt nghe và lịch sử trước đó chưa xác nhận.
