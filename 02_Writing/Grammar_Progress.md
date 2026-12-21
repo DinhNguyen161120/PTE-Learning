@@ -81,3 +81,5 @@
 - Phản xạ ngữ pháp 21/12: 2/3 (ChatGPT). Đúng from their teachers và make it difficult to concentrate on their lessons (đúng ngữ pháp nhưng chưa dùng for students theo yêu cầu). Lỗi completing on → completing; assigments → assignments. Cần kiểm tra lại complete + N và make it difficult for someone to V.
 
 - Kiểm tra lại 21/12: 1/2 (ChatGPT). Đúng make it difficult for students to complete và have difficulty completing their assignments; đã sửa giới từ và chính tả. Tái phạm SVA: This make → This makes / This can make. Cần kiểm tra ngắn SVA.
+
+- Phản xạ SVA 21/12: 4/4 (ChatGPT), makes; make; makes; make. Kết thúc luyện Writing hôm nay để chuyển Listening. PEEL vẫn 6,5/8, chưa đạt 7/8; giữ lịch ôn 24/12.
