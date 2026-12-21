@@ -56,3 +56,14 @@
 - Cụm ôn: I think / your watch is fast / you need to reset it. Từ cần chú ý khi nghe và đọc lại: think /θɪŋk/, watch /wɒtʃ/, fast /fɑːst/, reset /ˌriːˈset/.
 - Năm lượt RS gần nhất 21–22/12: Total trung bình 50,6/90; Content 2,16/3; Pronunciation 58,6/90; Fluency 65/90. #700 có Fluency cao nhất (83/90) nhưng Pronunciation thấp nhất (49/90). Hai câu chủ đề thông dụng #353/#700 trung bình 61,5/90 và ba câu còn lại trung bình 43,3/90; nhóm nhỏ và khác độ dài/cấu trúc. Tiếp tục luyện nhận diện từ học thuật đồng thời kiểm tra phát âm cả từ quen. Không suy ra điểm Speaking toàn bài.
 - Ôn +1, +3, +7 ngày và ghi lượt ôn riêng.
+
+## 22/12/2026 · RS #731 — African elephant
+
+- Nguồn: ảnh kết quả APEUni RS V3.0 lúc 00:08; một lượt nộp được ghi nhận, tổng số lượt trước đó chưa rõ.
+- Total: **42/90**. Content: **2,5/3**. Pronunciation: **45/90**. Fluency: **41/90**.
+- Câu đề (12 từ; viết hoa African theo chuẩn): The African elephant is the largest living land mammal in the world.
+- Nghĩa: Voi châu Phi là loài động vật có vú trên cạn lớn nhất còn sống trên thế giới.
+- Nhận diện ứng dụng: African và land gạch đỏ; elephant is the largest living và the (sau in) màu đỏ; The (đầu câu), mammal in và world màu xanh. Chưa có bản thu để xác nhận lỗi phát âm, thiếu từ hay ngắt nhịp.
+- Cụm ôn: The African elephant / is the largest living land mammal / in the world. Nhận diện và luyện African /ˈæfrɪkən/, elephant /ˈelɪfənt/, largest /ˈlɑːdʒɪst/, living /ˈlɪvɪŋ/, land /lænd/, mammal /ˈmæməl/. Từ mammal là từ chủ đề cần ôn, không phải lỗi phát âm xác nhận.
+- Content 2,5/3 tương đối cao so với 5 bài trước, nhưng Pronunciation 45 và Fluency 41 thấp nhất trong sáu bài. Cần luyện nói liền cụm, rõ âm, giữ tốc độ tự nhiên. Không quy điểm thấp của lượt này chỉ cho trí nhớ hoặc từ học thuật.
+- Sáu lượt RS liên tiếp ngày 21–22/12: trung bình Total 49,2/90; Content 2,22/3; Pronunciation 56,3/90; Fluency 61/90. Mẫu nhỏ, không suy ra điểm Speaking toàn bài. Ôn +1, +3 và +7 ngày.
