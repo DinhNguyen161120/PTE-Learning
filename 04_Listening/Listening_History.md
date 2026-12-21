@@ -37,3 +37,6 @@ APEUni 6/9 (66,7%); thiếu us và without; number → numbers. Không có lỗi
 
 ### 21/12/2026 – Phản xạ ngữ pháp WFD
 Bài điền từ 10 câu, chấm nội bộ 9/10, đạt mục tiêu 90%. Câu 8 be → been sau have now; củng cố modal + be + V3 và have/has + been + V3. Không phải điểm nghe APEUni; không có lỗi chính tả mới.
+
+### 21/12/2026 – Củng cố be/been
+Chấm nội bộ 5/5 (100%), đạt tiêu chí chuyển bài. Không có lỗi mới; cần kiểm tra chuyển giao sang nghe thực tế. Giữ lịch ôn 22/12, 24/12, 28/12 đã có; không tính vào điểm APEUni.
