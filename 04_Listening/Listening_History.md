@@ -31,3 +31,6 @@ APEUni 4/10 (40%); The effected bussiness manager is still open the new idea →
 APEUni 0/10; viết decades; người học báo không nhớ được câu. Luyện chia cụm Many diseases / that were once serious / have now been eradicated. Không xác nhận lỗi chính tả; số lượt nghe chưa xác nhận.
 ### 21/12/2026 – #1069 luyện nhớ sau khi đọc
 Manydiseases that were once serious now eradicated. Chấm nội bộ 6/10 từ khớp chính xác; 8/10 nếu tách khoảng trắng. Thiếu have và been; không tính vào điểm nghe APEUni.
+
+## 21/12/2026 – WFD #1071 (tạm tính câu mới 6/6)
+APEUni 6/9 (66,7%); thiếu us và without; number → numbers. Không có lỗi chính tả thuần túy. Tổng nhóm 6 câu tạm phân loại mới: 19/59 (32,2%); 10 câu ôn: 71/105; câu cũ ngoài nhóm #2468: 1/10. Tổng 17 câu: 91/174 (52,3%). Số lượt nghe và lịch sử trước đó của nhóm mới chưa xác nhận. Không cộng bài nhớ sau đọc.
