@@ -10,3 +10,6 @@ Repository hiện là công khai: giữ nguyên quy tắc riêng tư trong READM
 ## Ôn Write From Dictation
 
 Sau mỗi lượt WFD, lưu câu chuẩn, phần đã nhập, IPA, nghĩa tiếng Việt theo ngữ cảnh và liên kết APEUni trong thư mục cục bộ `04_Listening/Write_From_Dictation/`. Ghi cả hai IPA khi có hai từ dễ nhầm. Cập nhật `REVIEW_PLAN.md`, sổ lỗi chi tiết `Listening_Errors.csv` trong cùng thư mục và lịch ôn chung. Ôn vào ngày +1, +3 và +7, rồi điều chỉnh theo kết quả. Lịch chung chỉ cần thời gian và nội dung luyện.
+
+## Ôn chính tả mỗi sáng
+Mỗi khi phát hiện lỗi chính tả ở bất kỳ kỹ năng nào, cập nhật 05_Vocabulary/Spelling_Errors.csv (không trùng cặp lỗi) và lịch ôn chung. Mỗi buổi sáng dành 10 phút kiểm tra từ đến hạn và từ chưa ôn; dùng IPA, nghĩa tiếng Việt, viết lại không nhìn đáp án. Ôn +1, +3, +7, +14 ngày; sai lại thì bắt đầu lại chu kỳ; chỉ đánh dấu thành thạo sau ba buổi kiểm tra liên tiếp đúng. Phân biệt lỗi chính tả với số nhiều và lỗi nghe chưa xác định. Ghi kết quả thực tế, không đánh dấu trước.
