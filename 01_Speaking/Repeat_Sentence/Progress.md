@@ -67,3 +67,10 @@
 - Cụm ôn: The African elephant / is the largest living land mammal / in the world. Nhận diện và luyện African /ˈæfrɪkən/, elephant /ˈelɪfənt/, largest /ˈlɑːdʒɪst/, living /ˈlɪvɪŋ/, land /lænd/, mammal /ˈmæməl/. Từ mammal là từ chủ đề cần ôn, không phải lỗi phát âm xác nhận.
 - Content 2,5/3 tương đối cao so với 5 bài trước, nhưng Pronunciation 45 và Fluency 41 thấp nhất trong sáu bài. Cần luyện nói liền cụm, rõ âm, giữ tốc độ tự nhiên. Không quy điểm thấp của lượt này chỉ cho trí nhớ hoặc từ học thuật.
 - Sáu lượt RS liên tiếp ngày 21–22/12: trung bình Total 49,2/90; Content 2,22/3; Pronunciation 56,3/90; Fluency 61/90. Mẫu nhỏ, không suy ra điểm Speaking toàn bài. Ôn +1, +3 và +7 ngày.
+
+### Kiểm tra video phát lại RS #731 (22/12/2026)
+
+- Cùng lượt 42/90 đã ghi trước đó; không thêm lượt mới. Video khoảng 6 giây có âm thanh; phát lại bắt đầu khoảng 0,5 giây.
+- Kiểm tra tín hiệu âm thanh (RMS theo cửa sổ 20 ms, ngưỡng gần im lặng -40 dBFS, tính từ đầu luồng âm thanh): khoảng 0–1,12 giây rất nhỏ, 1,22–1,48 giây rất nhỏ (~0,26 giây), đoạn từ khoảng 1,48 đến 5,6 giây không có khoảng dưới ngưỡng kéo dài từ 0,18 giây trở lên. Đây là dữ liệu mức âm của video phát lại, không xác minh được vị trí từ hay ngữ điệu.
+- Chưa thể nghe/giải mã tiếng nói trực tiếp và công cụ nhận dạng ngoại tuyến thiếu mô hình; không chấm điểm độc lập, không xác nhận âm sai hoặc kết luận APEUni chấm quá nghiêm. Giữ nguyên điểm ứng dụng. Pearson Official Scored Practice Test dùng bộ máy chấm chính thức, thích hợp để đánh giá mức sẵn sàng khi cần.
+
