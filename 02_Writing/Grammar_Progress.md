@@ -100,3 +100,8 @@
 - Câu 1: influences phù hợp nghĩa đề. Đúng students' nhưng perfomance → performance (tái phạm lỗi chính tả bài 20).
 - Câu 3: This makes đúng; makes it difficulty → makes it difficult (tái phạm lỗi từ loại). Dùng đúng for students to understand their lessons. Phân biệt have difficulty + V-ing và make it difficult for someone to V.
 - Đạt mục tiêu SVA của bài này. Chưa coi SVA ổn định lâu dài; giữ lịch ôn và kiểm tra trong bài tự viết. Khởi động lại chu kỳ chính tả performance +1/+3/+7/+14 ngày; cặp lỗi đã có trong sổ chính tả nên không thêm trùng. Điểm PEEL vẫn 6,5/8. Tiếp tục luyện hai lỗi còn lại trong các bài mới.
+## Củng cố difficulty và difficult · 21/12/2026
+
+- ChatGPT: **4/4** (100%) ở bài chọn từ; đáp án difficulty / difficult / difficulty / difficult. Đã phân biệt đúng have difficulty + V-ing và make it difficult for someone to V khi có câu khung.
+- Không có lỗi mới trong bài này. Chưa xác nhận khả năng vận dụng tự viết ổn định sau lỗi makes it difficulty. Giữ lịch kiểm tra câu mới ngày 22/12, 24/12 và 28/12; giữ lịch chính tả performance và lessons. Điểm PEEL 6,5/8 không thay đổi.
+- Có thể kết thúc phần củng cố Writing trong buổi này và tiếp tục Listening theo kế hoạch. Bài dịch tổng hợp vẫn 2/5 ở lượt đầu; bài kiểm tra lại giữ nguyên 1/3 đúng hoàn toàn. Không đánh dấu vượt PEEL hoặc tự viết thành thạo.
