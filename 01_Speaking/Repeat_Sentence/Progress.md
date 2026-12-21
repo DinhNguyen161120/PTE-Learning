@@ -45,3 +45,14 @@
 - Người học tự nhận thấy từ thông dụng dễ nhớ, từ học thuật khó nhớ. So sánh #353 và #616 (cùng 9 từ): Total 66 so với 44, Content 2,7 so với 2,0, Fluency 69 so với 55, Pronunciation 59 so với 63. Quan sát ủng hộ giả thuyết độ quen thuộc từ vựng ảnh hưởng khả năng tái hiện nhưng hai câu khác cả độ phức tạp, âm tiết và cấu trúc. Cần thêm đề tương đương để kiểm tra.
 - Bốn lượt gần nhất 21–22/12: Total trung bình 49/90, Content 2,125/3, Pronunciation 61/90, Fluency 60,5/90. Không suy ra điểm Speaking toàn bài.
 - Điều chỉnh ôn: trong giờ Listening/Speaking hiện có dành 10 phút học nhận diện bằng âm thanh 6 từ từ các đề RS đã gặp (anatomy, complex, hypothetically, insufficient, mastery, progress). Nghe từ không nhìn chữ, nhắc lại, nói nghĩa rồi luyện cụm và câu. Kiểm tra cả câu thông dụng và câu học thuật cùng độ dài tương đương, giữ riêng lượt mới/lượt ôn. Ôn #353 và bộ từ +1/+3/+7 ngày. Không ghi lỗi chính tả hay phát âm chưa xác nhận.
+
+## 22/12/2026 · RS #700 — Watch
+
+- Nguồn: ảnh kết quả APEUni RS V3.0 lúc 00:06; một lượt nộp được ghi nhận, tổng số lượt trước đó chưa rõ.
+- Total: **57/90**. Content: **2,3/3**. Pronunciation: **49/90**. Fluency: **83/90**.
+- Câu đề (11 từ; thêm dấu câu khi trình bày): I think your watch is fast. You need to reset it.
+- Nghĩa: Tôi nghĩ đồng hồ của bạn chạy nhanh. Bạn cần chỉnh lại nó.
+- Nhận diện ứng dụng: think và reset đỏ; your vàng; watch is fast gạch đỏ; I, you need to, it xanh. Chưa có bản thu để xác nhận lỗi phát âm hoặc thiếu từ.
+- Cụm ôn: I think / your watch is fast / you need to reset it. Từ cần chú ý khi nghe và đọc lại: think /θɪŋk/, watch /wɒtʃ/, fast /fɑːst/, reset /ˌriːˈset/.
+- Năm lượt RS gần nhất 21–22/12: Total trung bình 50,6/90; Content 2,16/3; Pronunciation 58,6/90; Fluency 65/90. #700 có Fluency cao nhất (83/90) nhưng Pronunciation thấp nhất (49/90). Hai câu chủ đề thông dụng #353/#700 trung bình 61,5/90 và ba câu còn lại trung bình 43,3/90; nhóm nhỏ và khác độ dài/cấu trúc. Tiếp tục luyện nhận diện từ học thuật đồng thời kiểm tra phát âm cả từ quen. Không suy ra điểm Speaking toàn bài.
+- Ôn +1, +3, +7 ngày và ghi lượt ôn riêng.
