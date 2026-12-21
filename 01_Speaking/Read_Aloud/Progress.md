@@ -28,3 +28,7 @@ Chấm lại cùng một bản thu dài 25,47 giây bằng cách nghe và đối
 - **Lần luyện tiếp theo** · Giữ tốc độ hiện tại, luyện *is known for*, *their lives* và *published in Science / has discovered that starlings*.
 
 Điểm trên là nhận xét luyện tập theo từng tiêu chí. Không quy đổi sang điểm Speaking toàn bài.
+
+### Đính chính kiểm tra RA1439 (22/12/2026)
+
+Qua rà soát cách đánh giá, âm thanh của lượt ngày 21/12 chưa được xác minh bằng nghe trực tiếp trong phiên chấm. Rút lại các điểm 2/5 và 3/5 cùng nhận xét gán lỗi cho từng từ ở lượt này; giữ các ghi chú cũ để theo dõi việc đính chính. Độ dài 25,47 giây và khoảng tín hiệu nhỏ là số đo kỹ thuật, không đủ xác định từ được phát âm hoặc điểm fluency. Không sử dụng điểm này để ước lượng Speaking. Cần chấm lại khi có thể nghe bản thu hoặc có công cụ nhận diện phù hợp.
