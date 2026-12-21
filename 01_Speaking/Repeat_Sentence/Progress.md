@@ -34,3 +34,14 @@
 - Từ cần luyện: hypothetically /ˌhaɪpəˈθetɪkəli/, insufficient /ˌɪnsəˈfɪʃənt/, mastery /ˈmɑːstəri/, slows /sləʊz/, progress (danh từ) /ˈprəʊɡres/. IPA để ôn nhận diện, không phải lỗi phát âm đã xác nhận.
 - Tổng hợp ba lượt liên tiếp #411, #466 và #616 qua nửa đêm: Total trung bình 43,3/90; Content 1,93/3; Pronunciation 61,7/90; Fluency 57,7/90. Cả ba ảnh đều có cụm đầu bị gạch đỏ, kể cả đề ngắn 9 từ. Cần kiểm tra khả năng nhận diện từ đầu câu, ghi nhớ theo thứ tự và cả việc thu âm. Chưa có căn cứ kết luận nguyên nhân hoặc dự đoán điểm Speaking từ ba bài.
 - Ôn +1, +3 và +7 ngày; ghi lượt ôn riêng.
+
+## 22/12/2026 · RS #353 — Payment
+
+- Nguồn: ảnh kết quả APEUni RS V3.0 lúc 00:05; một lượt nộp được ghi nhận, tổng số lượt trước đó chưa rõ.
+- Total: **66/90**. Content: **2,7/3**. Pronunciation: **59/90**. Fluency: **69/90**.
+- Câu đề (9 từ): You can pay using cash or a credit card.
+- Nghĩa: Bạn có thể thanh toán bằng tiền mặt hoặc thẻ tín dụng.
+- Nhận diện ứng dụng: cash bị gạch đỏ, các từ khác màu xanh. Chưa có bản thu xác nhận lỗi bỏ sót hoặc phát âm.
+- Người học tự nhận thấy từ thông dụng dễ nhớ, từ học thuật khó nhớ. So sánh #353 và #616 (cùng 9 từ): Total 66 so với 44, Content 2,7 so với 2,0, Fluency 69 so với 55, Pronunciation 59 so với 63. Quan sát ủng hộ giả thuyết độ quen thuộc từ vựng ảnh hưởng khả năng tái hiện nhưng hai câu khác cả độ phức tạp, âm tiết và cấu trúc. Cần thêm đề tương đương để kiểm tra.
+- Bốn lượt gần nhất 21–22/12: Total trung bình 49/90, Content 2,125/3, Pronunciation 61/90, Fluency 60,5/90. Không suy ra điểm Speaking toàn bài.
+- Điều chỉnh ôn: trong giờ Listening/Speaking hiện có dành 10 phút học nhận diện bằng âm thanh 6 từ từ các đề RS đã gặp (anatomy, complex, hypothetically, insufficient, mastery, progress). Nghe từ không nhìn chữ, nhắc lại, nói nghĩa rồi luyện cụm và câu. Kiểm tra cả câu thông dụng và câu học thuật cùng độ dài tương đương, giữ riêng lượt mới/lượt ôn. Ôn #353 và bộ từ +1/+3/+7 ngày. Không ghi lỗi chính tả hay phát âm chưa xác nhận.
