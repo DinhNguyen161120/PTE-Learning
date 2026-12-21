@@ -83,3 +83,10 @@
 - Kiểm tra lại 21/12: 1/2 (ChatGPT). Đúng make it difficult for students to complete và have difficulty completing their assignments; đã sửa giới từ và chính tả. Tái phạm SVA: This make → This makes / This can make. Cần kiểm tra ngắn SVA.
 
 - Phản xạ SVA 21/12: 4/4 (ChatGPT), makes; make; makes; make. Kết thúc luyện Writing hôm nay để chuyển Listening. PEEL vẫn 6,5/8, chưa đạt 7/8; giữ lịch ôn 24/12.
+## Phản xạ viết câu tổng hợp · 21/12/2026 · lượt 1
+
+- ChatGPT: **2/5 câu đúng hoàn toàn** (40%); **3/5 câu đúng ngữ pháp và nghĩa** nếu tách riêng chính tả. Đạt câu 2 và 3. Câu 4 đúng cấu trúc have difficulty + V-ing và concentrate on; sai chính tả lessions → lessons.
+- Câu 1: teaching methods have developed → teaching methods have been developed. Thiếu been trong câu bị động của hiện tại hoàn thành; have developed có thể đúng ở nghĩa chủ động/tự phát triển.
+- Câu 5: This make it difficult → This makes it difficult. Tái phạm SVA sau bài riêng 4/4. Mẫu make it difficult for someone to V và complete their assignments đã đúng.
+- Phân biệt kết quả bài chọn từ be/been 5/5 với khả năng tự viết. Không đổi điểm PEEL 6,5/8.
+- Chưa đạt điều kiện 4/5 để chuyển sang nhóm WFD mới theo bài luyện này. Củng cố ba lỗi bằng câu mới; ôn lessons buổi sáng +1, +3, +7, +14 ngày. Sau khi nộp mới ghi kết quả kiểm tra lại.
