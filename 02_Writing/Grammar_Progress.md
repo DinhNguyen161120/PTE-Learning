@@ -94,3 +94,9 @@
 
 - ChatGPT: **2/3 đúng ngữ pháp và chính tả; 1/3 dịch đúng hoàn toàn**. Câu 1 đã dùng đúng have been developed trong ngữ cảnh mới. Câu 2 đúng have difficulty concentrating on their lessons và chính tả lessons, nhưng concentrating on (tập trung vào) lệch nghĩa đề yêu cầu understanding (hiểu). Câu 3 tái phạm This make → This makes, dù dùng đúng make it difficult for students to concentrate.
 - Không phát hiện lỗi chính tả mới. Giữ lịch ôn lessons và bị động hiện tại hoàn thành, chưa đánh dấu thành thạo. Tập trung sửa SVA và nghĩa khi dịch. Kiểm tra tiếp bằng hai câu mới; chưa đạt mục tiêu 3/3 của lượt này. Điểm PEEL giữ 6,5/8.
+## Phản xạ SVA bằng câu mới · 21/12/2026
+
+- ChatGPT: **SVA 3/3**; **2/3 câu đúng ngữ pháp nếu tách riêng chính tả; 1/3 câu đúng hoàn toàn**. Cả ba động từ influences, leads, makes phù hợp chủ ngữ This. Câu 2 đúng hoàn toàn.
+- Câu 1: influences phù hợp nghĩa đề. Đúng students' nhưng perfomance → performance (tái phạm lỗi chính tả bài 20).
+- Câu 3: This makes đúng; makes it difficulty → makes it difficult (tái phạm lỗi từ loại). Dùng đúng for students to understand their lessons. Phân biệt have difficulty + V-ing và make it difficult for someone to V.
+- Đạt mục tiêu SVA của bài này. Chưa coi SVA ổn định lâu dài; giữ lịch ôn và kiểm tra trong bài tự viết. Khởi động lại chu kỳ chính tả performance +1/+3/+7/+14 ngày; cặp lỗi đã có trong sổ chính tả nên không thêm trùng. Điểm PEEL vẫn 6,5/8. Tiếp tục luyện hai lỗi còn lại trong các bài mới.
