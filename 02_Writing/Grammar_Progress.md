@@ -90,3 +90,7 @@
 - Câu 5: This make it difficult → This makes it difficult. Tái phạm SVA sau bài riêng 4/4. Mẫu make it difficult for someone to V và complete their assignments đã đúng.
 - Phân biệt kết quả bài chọn từ be/been 5/5 với khả năng tự viết. Không đổi điểm PEEL 6,5/8.
 - Chưa đạt điều kiện 4/5 để chuyển sang nhóm WFD mới theo bài luyện này. Củng cố ba lỗi bằng câu mới; ôn lessons buổi sáng +1, +3, +7, +14 ngày. Sau khi nộp mới ghi kết quả kiểm tra lại.
+## Kiểm tra lại phản xạ viết câu tổng hợp · 21/12/2026
+
+- ChatGPT: **2/3 đúng ngữ pháp và chính tả; 1/3 dịch đúng hoàn toàn**. Câu 1 đã dùng đúng have been developed trong ngữ cảnh mới. Câu 2 đúng have difficulty concentrating on their lessons và chính tả lessons, nhưng concentrating on (tập trung vào) lệch nghĩa đề yêu cầu understanding (hiểu). Câu 3 tái phạm This make → This makes, dù dùng đúng make it difficult for students to concentrate.
+- Không phát hiện lỗi chính tả mới. Giữ lịch ôn lessons và bị động hiện tại hoàn thành, chưa đánh dấu thành thạo. Tập trung sửa SVA và nghĩa khi dịch. Kiểm tra tiếp bằng hai câu mới; chưa đạt mục tiêu 3/3 của lượt này. Điểm PEEL giữ 6,5/8.
