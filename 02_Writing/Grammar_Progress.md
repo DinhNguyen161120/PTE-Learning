@@ -68,3 +68,5 @@
 
 - ChatGPT chấm 1/2 câu đúng ngữ pháp. Câu 1: by → because of khi nêu nguyên nhân sau have difficulty; phân biệt be distracted by. Câu 2: đúng lead to + V-ing, cấu trúc song song và their academic performance; important instructions sát đề hơn important information.
 - Cần kiểm tra lại giới từ trước khi viết PEEL.
+
+- Củng cố 21/12: 3/3 (ChatGPT), chọn đúng by, on, because of. Đạt điều kiện viết lại PEEL; cần kiểm tra vận dụng tự viết.
