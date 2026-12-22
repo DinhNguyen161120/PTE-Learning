@@ -136,3 +136,7 @@
 ## 22/12/2026 — Ngữ pháp từ WFD #1073
 
 - APEUni 8/10 từ (80%); watch thay walk to. Khung It takes a long time to + V1 đúng hình thức; câu khác nghĩa. Phân biệt to nguyên mẫu trước walk và to giới từ chỉ đích trong walk to the university. Không có lỗi chính tả xác nhận, nguyên nhân nghe chưa rõ. Luyện vận dụng It takes (someone) + thời gian + to V1 bằng dịch câu.
+
+## 22/12/2026 — Ngữ pháp từ WFD #1231
+
+- APEUni 3/8 từ (37,5%); bài tự luyện, không phải kết quả Writing. academic thay economic; prediction thay predictions; turndowns thay turned out nên thiếu động từ chính phù hợp; thiếu be trước incorrect trong turn out to be + Adj. Không xác nhận lỗi chính tả thuần túy hoặc nguyên nhân nghe do chưa có audio. Ôn phân biệt academic/economic, danh từ số ít/số nhiều và turn out to be + Adj/N bằng đọc-viết ngày 23/12, 25/12, 29/12. Chưa kiểm tra vận dụng.
