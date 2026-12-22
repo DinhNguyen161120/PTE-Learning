@@ -1,6 +1,7 @@
 # PTE Learning
 
 - [Bài luyện Writing](02_Writing/Exercises), gồm các bài ngữ pháp, dịch câu và viết đoạn PEEL.
+- [Phân tích ngữ pháp WFD người học tự nộp](02_Writing/WFD_Grammar_Progress.csv).
 - [Tiến độ Listening FIB](04_Listening/Listening_FIB/Progress.csv).
 - [Tiến độ nghe từ vựng học thuật](05_Vocabulary/Academic_Listening_Progress.csv).
 - [Lịch học mẫu](06_Study_Plans/Weekly_Schedule.md) và [từ vựng Read Aloud](05_Vocabulary/Vocabulary.csv).
