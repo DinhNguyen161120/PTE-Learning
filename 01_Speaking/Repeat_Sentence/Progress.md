@@ -74,3 +74,8 @@
 - Kiểm tra tín hiệu âm thanh (RMS theo cửa sổ 20 ms, ngưỡng gần im lặng -40 dBFS, tính từ đầu luồng âm thanh): khoảng 0–1,12 giây rất nhỏ, 1,22–1,48 giây rất nhỏ (~0,26 giây), đoạn từ khoảng 1,48 đến 5,6 giây không có khoảng dưới ngưỡng kéo dài từ 0,18 giây trở lên. Đây là dữ liệu mức âm của video phát lại, không xác minh được vị trí từ hay ngữ điệu.
 - Chưa thể nghe/giải mã tiếng nói trực tiếp và công cụ nhận dạng ngoại tuyến thiếu mô hình; không chấm điểm độc lập, không xác nhận âm sai hoặc kết luận APEUni chấm quá nghiêm. Giữ nguyên điểm ứng dụng. Pearson Official Scored Practice Test dùng bộ máy chấm chính thức, thích hợp để đánh giá mức sẵn sàng khi cần.
 
+## 22/12/2026 · Ôn RS #411 và #466 — tự nhận xét Fluency
+
+- Người học báo rằng cả hai câu khi nhắc lại đều không trôi chảy. Đây là tự nhận xét, chưa có điểm số hoặc bản thu của lượt ôn; không ghi điểm số hay kết luận về nguyên nhân.
+- Thử phân biệt hai tình huống: đọc khi nhìn câu (nhịp nói và phát âm) và nghe rồi nhắc lại không nhìn câu (nhận diện, ghi nhớ và tái hiện). Luyện #411 theo cụm ngắn, nối dần thành câu, sau đó kiểm tra lại khi không nhìn văn bản. Nếu nói trôi khi đọc nhưng khó khi nghe-nhắc, ưu tiên khả năng giữ cụm và truy hồi; nếu đọc cũng vấp, ưu tiên luyện nói và nhịp. Giữ tốc độ tự nhiên, không đọc bù bằng từ thừa.
+- Tạm ưu tiên #411; chuyển #466 và hai câu mới sau khi kiểm tra. Yêu cầu ảnh điểm lượt ôn; giữ nguyên điểm cũ. Lịch ôn đã lập vẫn giữ.
