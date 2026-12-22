@@ -13,3 +13,7 @@ Sau mỗi lượt WFD, lưu câu chuẩn, phần đã nhập, IPA, nghĩa tiến
 
 ## Ôn chính tả mỗi sáng
 Mỗi khi phát hiện lỗi chính tả ở bất kỳ kỹ năng nào, cập nhật 05_Vocabulary/Spelling_Errors.csv (không trùng cặp lỗi) và lịch ôn chung. Mỗi buổi sáng dành 10 phút kiểm tra từ đến hạn và từ chưa ôn; dùng IPA, nghĩa tiếng Việt, viết lại không nhìn đáp án. Ôn +1, +3, +7, +14 ngày; sai lại thì bắt đầu lại chu kỳ; chỉ đánh dấu thành thạo sau ba buổi kiểm tra liên tiếp đúng. Phân biệt lỗi chính tả với số nhiều và lỗi nghe chưa xác định. Ghi kết quả thực tế, không đánh dấu trước.
+
+## Nguồn đề luyện
+
+Theo yêu cầu người học ngày 22/12/2026, ưu tiên đề có sẵn trên APEUni cho các dạng bài thi PTE. Khi cần đề mới, yêu cầu người học tự chọn đề và gửi ảnh kết quả thay vì tự tạo audio hoặc đề mô phỏng. Chỉ tự tạo khi người học yêu cầu; có thể tiếp tục bài củng cố từ vựng, chính tả, ngữ pháp và Writing dựa trên lỗi thực tế.
