@@ -110,3 +110,8 @@
 
 - APEUni 8/10 từ (80%); đây là điểm WFD do người học tự nộp, không phải điểm Writing tự viết. Thiếu in trong increased in academic communities; thank to → thanks to. Ngữ pháp: increase dùng nội động từ trong câu chuẩn; in + danh từ chỉ phạm vi; thanks to + danh từ chỉ nguyên nhân.
 - Chưa xác định nguyên nhân nghe, chưa thêm lỗi chính tả thuần túy. Kiểm tra vận dụng bằng câu dịch mới vào 23/12, 25/12, 29/12. Chưa có kết quả kiểm tra củng cố.
+
+## 22/12/2026 — Ngữ pháp từ WFD #1036
+
+- APEUni 3/10 từ; bài tự luyện gửi ảnh, không phải điểm Writing. Ôn department is doing (chủ ngữ số ít và hiện tại tiếp diễn), some crucial work (work không đếm được), work on climate change (giới từ và cụm chủ đề). Dạng departments và changes là từ hợp lệ nhưng không khớp đáp án. cursur không khớp crucial; nguyên nhân nghe/chính tả chưa xác định, thêm crucial vào từ vựng và ôn chính tả mang tính học từ, không xác nhận lỗi chính tả thuần túy.
+- Củng cố bằng bài dịch Việt-Anh; giữ lịch 23/12, 25/12, 29/12. Chưa có kết quả kiểm tra vận dụng.
