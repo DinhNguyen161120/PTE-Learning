@@ -128,3 +128,7 @@
 
 - APEUni 6/9 từ (66,7%); nhầm experience với experiments, dùng are hợp với chủ ngữ số nhiều đã viết, thiếu vital. Câu nộp đúng cú pháp; đáp án experience (kinh nghiệm, không đếm được) đi với is. Không coi are là lỗi SVA độc lập trong câu nộp; không có lỗi chính tả xác nhận hay nguyên nhân nghe đã xác định.
 - Ôn practical experience / experiments, a vital part of + N và chủ ngữ không đếm được + động từ số ít. Dịch câu kiểm tra vận dụng vào 23/12, 25/12, 29/12.
+
+## 22/12/2026 — Ngữ pháp từ WFD #475
+
+- APEUni 6/10 từ (60%); shoud → should (lỗi chính tả thiếu l); turn owner paper thay term papers; thiếu general. Khung submit + O + to đúng. Ôn should + V1; your + cụm danh từ, term papers (số nhiều), submit something to someone/place, general office. Chưa xác định nguyên nhân nghe. Từ should vào lịch chính tả +1/+3/+7/+14; cụm từ ôn bằng đọc-viết +1/+3/+7.
