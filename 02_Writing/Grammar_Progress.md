@@ -105,3 +105,8 @@
 - ChatGPT: **4/4** (100%) ở bài chọn từ; đáp án difficulty / difficult / difficulty / difficult. Đã phân biệt đúng have difficulty + V-ing và make it difficult for someone to V khi có câu khung.
 - Không có lỗi mới trong bài này. Chưa xác nhận khả năng vận dụng tự viết ổn định sau lỗi makes it difficulty. Giữ lịch kiểm tra câu mới ngày 22/12, 24/12 và 28/12; giữ lịch chính tả performance và lessons. Điểm PEEL 6,5/8 không thay đổi.
 - Có thể kết thúc phần củng cố Writing trong buổi này và tiếp tục Listening theo kế hoạch. Bài dịch tổng hợp vẫn 2/5 ở lượt đầu; bài kiểm tra lại giữ nguyên 1/3 đúng hoàn toàn. Không đánh dấu vượt PEEL hoặc tự viết thành thạo.
+
+## 22/12/2026 — Ngữ pháp từ WFD #98
+
+- APEUni 8/10 từ (80%); đây là điểm WFD do người học tự nộp, không phải điểm Writing tự viết. Thiếu in trong increased in academic communities; thank to → thanks to. Ngữ pháp: increase dùng nội động từ trong câu chuẩn; in + danh từ chỉ phạm vi; thanks to + danh từ chỉ nguyên nhân.
+- Chưa xác định nguyên nhân nghe, chưa thêm lỗi chính tả thuần túy. Kiểm tra vận dụng bằng câu dịch mới vào 23/12, 25/12, 29/12. Chưa có kết quả kiểm tra củng cố.
