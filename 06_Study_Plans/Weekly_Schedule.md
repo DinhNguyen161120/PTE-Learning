@@ -1,6 +1,6 @@
 # Tuần mẫu · Writing và Reading (phạm vi gia sư từ 22/12/2026)
 
-Giữ khung thời gian học trước đây làm tham khảo, không bắt buộc học hết nếu người học không rảnh. Gia sư chỉ hỗ trợ Writing và Reading. Không giao bài Speaking/Listening; kết quả cũ vẫn được bảo lưu.
+Giữ khung thời gian học trước đây làm tham khảo, không bắt buộc học hết nếu người học không rảnh. Gia sư chỉ hỗ trợ Writing và Reading. Không giao bài Speaking/Listening; kết quả cũ vẫn được bảo lưu. Ngoại lệ: phân tích ngữ pháp và chính tả của câu WFD người học tự làm và chủ động gửi; ôn qua đọc/viết, không giao bài nghe.
 
 | Ngày | Khung giờ gợi ý | Writing | Reading |
 |---|---|---|---|
