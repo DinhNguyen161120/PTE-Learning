@@ -132,3 +132,7 @@
 ## 22/12/2026 — Ngữ pháp từ WFD #475
 
 - APEUni 6/10 từ (60%); shoud → should (lỗi chính tả thiếu l); turn owner paper thay term papers; thiếu general. Khung submit + O + to đúng. Ôn should + V1; your + cụm danh từ, term papers (số nhiều), submit something to someone/place, general office. Chưa xác định nguyên nhân nghe. Từ should vào lịch chính tả +1/+3/+7/+14; cụm từ ôn bằng đọc-viết +1/+3/+7.
+
+## 22/12/2026 — Ngữ pháp từ WFD #1073
+
+- APEUni 8/10 từ (80%); watch thay walk to. Khung It takes a long time to + V1 đúng hình thức; câu khác nghĩa. Phân biệt to nguyên mẫu trước walk và to giới từ chỉ đích trong walk to the university. Không có lỗi chính tả xác nhận, nguyên nhân nghe chưa rõ. Luyện vận dụng It takes (someone) + thời gian + to V1 bằng dịch câu.
