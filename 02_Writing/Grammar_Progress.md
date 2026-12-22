@@ -119,3 +119,7 @@
 ## 22/12/2026 — Ngữ pháp từ WFD #1442
 
 - APEUni 3/11 từ (27,3%); bài tự luyện gửi ảnh; không phải điểm Writing. Thiếu A world-renowned expert on; financial developments thay financial management; get final thay give a guest. Will + V1 đúng hình thức nhưng get sai nghĩa. Ôn a + adjective + countable noun; expert on + topic; financial management; give a guest lecture. Không có lỗi chính tả xác nhận; chưa rõ nguyên nhân nghe. Củng cố bằng dịch/collocation 23/12, 25/12, 29/12.
+
+## 22/12/2026 — Ngữ pháp từ WFD #1444
+
+- APEUni 8/9 từ (88,9%); nhầm study thành live. Câu nộp vẫn đúng ngữ pháp và hợp nghĩa, không có lỗi chính tả. Dùng đúng information technology has changed và the way people live today. Đây là câu chép lại từ bài WFD; chưa xác nhận vận dụng trong Writing tự viết. Luyện áp dụng the way + S + V và have/has + V3 trong câu dịch chủ đề công nghệ.
