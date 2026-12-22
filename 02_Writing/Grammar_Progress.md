@@ -123,3 +123,8 @@
 ## 22/12/2026 — Ngữ pháp từ WFD #1444
 
 - APEUni 8/9 từ (88,9%); nhầm study thành live. Câu nộp vẫn đúng ngữ pháp và hợp nghĩa, không có lỗi chính tả. Dùng đúng information technology has changed và the way people live today. Đây là câu chép lại từ bài WFD; chưa xác nhận vận dụng trong Writing tự viết. Luyện áp dụng the way + S + V và have/has + V3 trong câu dịch chủ đề công nghệ.
+
+## 22/12/2026 — Ngữ pháp từ WFD #217
+
+- APEUni 6/9 từ (66,7%); nhầm experience với experiments, dùng are hợp với chủ ngữ số nhiều đã viết, thiếu vital. Câu nộp đúng cú pháp; đáp án experience (kinh nghiệm, không đếm được) đi với is. Không coi are là lỗi SVA độc lập trong câu nộp; không có lỗi chính tả xác nhận hay nguyên nhân nghe đã xác định.
+- Ôn practical experience / experiments, a vital part of + N và chủ ngữ không đếm được + động từ số ít. Dịch câu kiểm tra vận dụng vào 23/12, 25/12, 29/12.
