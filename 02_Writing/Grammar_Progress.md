@@ -17,7 +17,7 @@
 - 23/12: chính tả, số ít/số nhiều, từ vựng 9/9 theo IPA/nghĩa; không lỗi mới. Collocation 9/10 rồi 5/5; dịch 5 câu 1/5 sát nghĩa hoàn toàn, 3/5 ngữ pháp; kiểm tra lại 2/4, rồi 0/2 toàn câu (2/2 cấu trúc), cuối cùng số nhiều 3/3. Không quy đổi các kết quả này thành điểm PTE.
 - Giữ lịch ôn 24/12, 26/12, 30/12 cho lỗi Writing và các ngày chính tả/collocation đã lập. Thực hiện qua câu và Essay, giữ mục chưa ôn.
 - WFD 22/12: 45/77 từ đúng theo APEUni, chỉ chữa ngữ pháp khi người học chủ động gửi; chi tiết [WFD_Grammar_Progress.csv](WFD_Grammar_Progress.csv).
-- Chưa có bài Essay hoàn chỉnh theo kế hoạch mới. Chờ đề APEUni thực tế đầu tiên. Điểm PEEL cũ không đổi.
+- Đã nhận [Essay 01 — Climate Change](Essay_Bank/2026-12-23_Essay-01_Climate-Change.md), T01; có dàn ý hướng dẫn, chưa nộp bài viết hoặc xác nhận ID APEUni. Điểm PEEL cũ không đổi.
 
 ## Nguồn lịch sử và nhật ký
 - [Lịch sử chi tiết đến 23/12/2026 (lưu nguyên bản)](Archive/Grammar_Progress_Through_2026-12-23.md) · [bản trước khi cấu trúc lại](https://github.com/DinhNguyen161120/PTE-Learning/blob/c5ffc8e000424c61a500ae52628ddb963946c25f/02_Writing/Grammar_Progress.md).
