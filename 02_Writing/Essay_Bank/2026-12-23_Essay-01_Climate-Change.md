@@ -41,3 +41,7 @@
 - Cách nói tự nhiên/sát đề hơn, không quy là lỗi ngữ pháp: lead to affecting people's lives → negatively affect people's lives; take actions → take action khi nói chung; knowledge about protected environments → knowledge of environmental protection (nghĩa khác); reduce pollution → reduce carbon emissions để bám đề.
 - Bước tiếp theo: củng cố 3 câu tự dịch về climate change + V-s/es; have an effect on; one of the main + N plurals. Sau đó sửa mở bài nêu rõ governments là chủ thể chính, body 1 về quyền ban hành luật, body 2 nêu cả doanh nghiệp và cá nhân hỗ trợ, kết luận chốt lại lập trường; 220–260 từ. Không giao đề mới thứ hai trong ngày.
 - Lịch chính tả +1/+3/+7/+14 (24/12, 26/12, 30/12, 06/01/2027); ngữ pháp +1/+3/+7. Chưa ghi kết quả ôn trước.
+
+## Củng cố 3 câu — 23/12/2026 (ChatGPT)
+- 0/3 câu đúng hoàn toàn. (1) Climate change negatively affect → Climate change negatively affects: SVA tái phạm dù có trạng từ. (2) have big effect on → have a big effect on: đã dùng đúng danh từ effect và giới từ on, thiếu mạo từ a. (3) One of the main responsibility → One of the main responsibilities; is that environmental protection → is to protect the environment / is environmental protection: số nhiều và sau that cần mệnh đề đầy đủ. Đúng is sau chủ ngữ one of; sở hữu people's đúng.
+- Không lỗi chính tả mới; responsibility là dạng số ít đúng chính tả nhưng sai ngữ pháp trong ngữ cảnh. Không thay đổi điểm Essay 4,5/10. Kiểm tra 3 câu mới, rồi sửa bài Essay 01, vẫn chỉ một đề trong ngày. Giữ mốc ôn đã lập.
