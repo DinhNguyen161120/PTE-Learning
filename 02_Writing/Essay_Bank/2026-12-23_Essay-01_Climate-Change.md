@@ -59,3 +59,14 @@ In conclusion, I believe that governments have the greatest responsibility for t
 
 - Học khung: In my opinion, ... although ...; The main reason is that ...; This is because ...; For example, ...; As a result, ...; However, ...; For instance, ...; Nevertheless, ...; In conclusion, I believe that ... . Thay luận điểm, lý do và ví dụ cho từng đề; không học thuộc cả bài để áp vào các chủ đề khác.
 - Cấu trúc trọng tâm: one of the most serious environmental problems; governments have; require companies to reduce; the greatest responsibility; cooperation among all three groups is necessary. Sau khi đọc, tự viết lại cùng đề; các bài củng cố chưa làm giữ trạng thái chưa nộp.
+
+## Bản mẫu ngắn để học thuộc — ưu tiên sử dụng
+Theo yêu cầu mới của người học: bài mẫu ngắn khoảng 210–220 từ, câu đơn giản dễ nhớ. Bản dưới 214 từ, 4 đoạn; thay cho bản 231 từ khi học thuộc. Không phải bài người học nộp, không thay điểm. Học theo từng đề; gặp đề khác cần điều chỉnh ý đúng câu hỏi.
+
+Climate change is a serious global issue that affects people's lives. In my opinion, governments should take the main responsibility for solving this problem. However, large companies and individuals also play important roles.
+
+The main reason is that governments have the power to make environmental laws. These laws can require companies to reduce their carbon emissions. For example, governments can set limits on the amount of pollution produced by factories. They can also invest in renewable energy and improve public transport. As a result, these policies can help reduce carbon emissions and protect the environment.
+
+However, companies and individuals also have a responsibility to address climate change. Companies can use cleaner energy and reduce waste during production. Individuals can change their daily habits. For instance, they can use public transport instead of driving their own cars and save energy at home by turning off unnecessary lights. These actions can help reduce pollution. Nevertheless, companies and individuals need guidance and support from governments to make these changes more effective.
+
+In conclusion, I believe that governments have the greatest responsibility for tackling climate change because they can introduce effective policies. At the same time, businesses and individuals should support these policies through their own actions. Cooperation among all three groups is necessary to protect the environment.

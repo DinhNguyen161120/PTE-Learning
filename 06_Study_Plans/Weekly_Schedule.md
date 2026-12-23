@@ -11,6 +11,8 @@
 
 Có thể chia linh hoạt theo giờ rảnh. Ngày bận: ưu tiên 10 phút sáng + 1 Essay (rút gọn phân tích) + 1 FIB nếu còn thời gian; không ép học bù nhiều đề. Một đề mới mỗi ngày; sửa lại cùng đề không tính đề mới. Không giao Listening/Speaking, kể cả ngày cuối tuần. Nếu chủ động gửi WFD, phân tích ngữ pháp riêng.
 
+**Bài mẫu Essay:** theo yêu cầu mới, mỗi đề có bài mẫu T01–T05 hoàn chỉnh khoảng 210–220 từ, câu ngắn dễ học thuộc; thực hành nhớ lại và điều chỉnh nếu câu hỏi khác. Bài tự viết được chấm riêng; không mặc định bài đã thuộc là bài đạt.
+
 ## Chu kỳ 14 ngày đầu
 - Ngày 1–3: tập chọn template và lập dàn ý có hướng dẫn; mỗi ngày một Essay mới, ưu tiên chủ đề quen thuộc nếu có trong bộ tủ.
 - Ngày 4–7: lần lượt phủ các dạng chưa luyện trong T01–T05 nếu có đề; thử tự lập dàn ý, được hỗ trợ sau khi thử. Ngày 7 vẫn làm một đề mới và tổng kết lỗi tái phạm.
