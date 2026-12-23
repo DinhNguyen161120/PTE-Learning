@@ -140,3 +140,7 @@
 ## 22/12/2026 — Ngữ pháp từ WFD #1231
 
 - APEUni 3/8 từ (37,5%); bài tự luyện, không phải kết quả Writing. academic thay economic; prediction thay predictions; turndowns thay turned out nên thiếu động từ chính phù hợp; thiếu be trước incorrect trong turn out to be + Adj. Không xác nhận lỗi chính tả thuần túy hoặc nguyên nhân nghe do chưa có audio. Ôn phân biệt academic/economic, danh từ số ít/số nhiều và turn out to be + Adj/N bằng đọc-viết ngày 23/12, 25/12, 29/12. Chưa kiểm tra vận dụng.
+
+## 23/12/2026 — Củng cố collocation và cấu trúc từ WFD (đọc-viết)
+
+- ChatGPT: 9/10 (90%) bài chọn đáp án. Đúng thanks to, work on, expert on, give a lecture, experience is, submit ... to, the way + S + V, It takes time to V1 và economic predictions. Câu 10: turn out to being effective → turn out to be effective; to ở đây là dấu hiệu nguyên mẫu nên cần V1, không phải giới từ. Đây là lỗi dạng động từ, không phải chính tả. Đạt ngưỡng chọn từ ≥80%; chưa đánh giá tự nhớ nghĩa hoặc tự viết các cụm. Cần kiểm tra lại bằng điền từ không lựa chọn và câu dịch. Giữ lịch ôn 25/12 và 29/12; không giao bài nghe.
