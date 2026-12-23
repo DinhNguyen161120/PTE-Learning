@@ -144,3 +144,7 @@
 ## 23/12/2026 — Củng cố collocation và cấu trúc từ WFD (đọc-viết)
 
 - ChatGPT: 9/10 (90%) bài chọn đáp án. Đúng thanks to, work on, expert on, give a lecture, experience is, submit ... to, the way + S + V, It takes time to V1 và economic predictions. Câu 10: turn out to being effective → turn out to be effective; to ở đây là dấu hiệu nguyên mẫu nên cần V1, không phải giới từ. Đây là lỗi dạng động từ, không phải chính tả. Đạt ngưỡng chọn từ ≥80%; chưa đánh giá tự nhớ nghĩa hoặc tự viết các cụm. Cần kiểm tra lại bằng điền từ không lựa chọn và câu dịch. Giữ lịch ôn 25/12 và 29/12; không giao bài nghe.
+
+## 23/12/2026 — Kiểm tra lại Collocation không có lựa chọn
+
+- ChatGPT: 5/5 (100%); be / reducing / be / way / to. Đúng hai ví dụ turn out to be + Adj và lead to + V-ing; đúng the way + S + V và submit + O + to. Lỗi being → be ở mini-test được sửa trong câu có khung. Không có lỗi mới. Đạt điều kiện chuyển sang Writing dịch 5 câu mới; chưa xác nhận vận dụng trong câu hoàn toàn tự viết hoặc tự nhớ nghĩa. Giữ các mốc ôn 25/12 và 29/12; không ghi điểm APEUni hay thay đổi điểm PEEL.
