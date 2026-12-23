@@ -160,3 +160,7 @@
 ## 23/12/2026 — Kiểm tra hai câu trọng tâm Writing
 
 - Kiểm tra tiếp 2 câu ChatGPT 23/12: 0/2 đúng hoàn toàn; 2/2 cấu trúc trọng tâm. Câu 1 đúng have difficulty following và parents' nhưng instruction → instructions để sát nghĩa nhiều hướng dẫn cụ thể; instruction không đếm được cũng hợp lệ trong nghĩa giảng dạy chung. Câu 2 đúng Online learning leads to (SVA) nhưng many change → many changes. Không có lỗi chính tả. Cần củng cố dạng số nhiều danh từ đếm được; kiểm tra 3 mục điền dạng số nhiều (instructions/changes/methods) trước khi chuyển PEEL. Giữ lịch ôn 24/12, 26/12, 30/12; chưa thay đổi điểm PEEL.
+
+## 23/12/2026 — Củng cố dạng số nhiều
+
+- Củng cố số nhiều danh từ 23/12 (ChatGPT): 3/3 (100%) — instructions / changes / methods. Đã sửa dạng số nhiều trong câu khung; chưa xác nhận tự viết đoạn văn không tái phạm. Không lỗi mới. Đạt điều kiện chuyển PEEL theo mục tiêu bài củng cố; giữ nguyên điểm của các lượt dịch trước và PEEL 6,5/8; giữ lịch ôn 24/12, 26/12, 30/12.
