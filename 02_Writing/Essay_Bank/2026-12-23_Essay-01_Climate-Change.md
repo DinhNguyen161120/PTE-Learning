@@ -45,3 +45,17 @@
 ## Củng cố 3 câu — 23/12/2026 (ChatGPT)
 - 0/3 câu đúng hoàn toàn. (1) Climate change negatively affect → Climate change negatively affects: SVA tái phạm dù có trạng từ. (2) have big effect on → have a big effect on: đã dùng đúng danh từ effect và giới từ on, thiếu mạo từ a. (3) One of the main responsibility → One of the main responsibilities; is that environmental protection → is to protect the environment / is environmental protection: số nhiều và sau that cần mệnh đề đầy đủ. Đúng is sau chủ ngữ one of; sở hữu people's đúng.
 - Không lỗi chính tả mới; responsibility là dạng số ít đúng chính tả nhưng sai ngữ pháp trong ngữ cảnh. Không thay đổi điểm Essay 4,5/10. Kiểm tra 3 câu mới, rồi sửa bài Essay 01, vẫn chỉ một đề trong ngày. Giữ mốc ôn đã lập.
+
+## Bài mẫu theo yêu cầu người học (23/12/2026)
+- T01 biến thể hỏi trách nhiệm chính; 231 từ (37/75/82/37). Bài do gia sư viết để học cách triển khai, không phải bài nộp, không chấm điểm và không đổi kết quả lượt 1.
+
+Climate change is one of the most serious environmental problems facing the world today. In my opinion, governments should take primary responsibility for addressing this issue, although large companies and individuals also have important roles to play.
+
+The main reason is that governments have the power to introduce and enforce environmental laws. This is because governments can establish rules that require companies to reduce their carbon emissions. For example, governments can set limits on the amount of carbon dioxide that factories release into the atmosphere. They can also invest in public transport and renewable energy. As a result, these policies can help reduce pollution and address climate change on a large scale.
+
+However, large companies and individuals also play important roles in protecting the environment. Companies can use renewable energy in their production processes, while individuals can make changes to their daily habits. For instance, people can use public transport instead of driving private cars, and companies can invest in more energy-efficient equipment. These actions can help reduce energy consumption and carbon emissions. Nevertheless, the efforts of companies and individuals are more likely to be effective when governments provide clear policies and financial support.
+
+In conclusion, I believe that governments have the greatest responsibility for tackling climate change because they can introduce policies that influence both businesses and individuals. However, cooperation among all three groups is necessary to protect the environment.
+
+- Học khung: In my opinion, ... although ...; The main reason is that ...; This is because ...; For example, ...; As a result, ...; However, ...; For instance, ...; Nevertheless, ...; In conclusion, I believe that ... . Thay luận điểm, lý do và ví dụ cho từng đề; không học thuộc cả bài để áp vào các chủ đề khác.
+- Cấu trúc trọng tâm: one of the most serious environmental problems; governments have; require companies to reduce; the greatest responsibility; cooperation among all three groups is necessary. Sau khi đọc, tự viết lại cùng đề; các bài củng cố chưa làm giữ trạng thái chưa nộp.
