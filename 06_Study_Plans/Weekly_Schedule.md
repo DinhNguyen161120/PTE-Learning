@@ -1,20 +1,24 @@
-# Tuần mẫu · Writing và Reading (phạm vi gia sư từ 22/12/2026)
+# Lịch học Writing & Reading — một Essay APEUni/ngày
+Áp dụng từ 23/12/2026 theo yêu cầu mới. Overall 62, từng kỹ năng ≥54; gia sư chỉ hỗ trợ Writing/Reading, chữa ngữ pháp WFD khi chủ động gửi.
 
-Giữ khung thời gian học trước đây làm tham khảo, không bắt buộc học hết nếu người học không rảnh. Gia sư chỉ hỗ trợ Writing và Reading. Không giao bài Speaking/Listening; kết quả cũ vẫn được bảo lưu. Ngoại lệ: phân tích ngữ pháp và chính tả của câu WFD người học tự làm và chủ động gửi; ôn qua đọc/viết, không giao bài nghe.
+## Mỗi ngày (120 phút gợi ý, nghỉ 10 phút riêng)
+| Khối | Thời lượng | Nội dung |
+|---|---:|---|
+| Sáng | 10 phút | Chính tả đến hạn: IPA và nghĩa, ẩn đáp án; ôn +1/+3/+7/+14, phân biệt dạng số và lỗi nghe |
+| Writing | 60 phút | 1 đề Essay trong bộ tủ APEUni: chọn template (5p), dàn ý PEEL (10p), 5–8 cụm theo chủ đề (10p), viết (20p), chấm sửa (15p) |
+| Reading | 40 phút | 1–2 Reading FIB mới APEUni: làm lần đầu, gửi kết quả, giải thích blank sai (nghĩa sát, IPA, từ loại, giới từ, collocation), kiểm tra ngắn |
+| Cuối | 10 phút | Viết lại 2–3 câu sai / ôn tới hạn; tổng kết, cập nhật GitHub |
 
-| Ngày | Khung giờ gợi ý | Writing | Reading |
-|---|---|---|---|
-| Thứ hai–thứ sáu | 07:30–08:00 và 20:00–21:40 (nghỉ 20:40–20:50) | 60 phút (gồm 10 phút chính tả sáng) | 60 phút |
-| Thứ bảy–chủ nhật | 08:00–11:00 và 14:00–17:00; chia nhỏ và nghỉ nếu cần | Tối đa 180 phút | Tối đa 180 phút |
+Có thể chia linh hoạt theo giờ rảnh. Ngày bận: ưu tiên 10 phút sáng + 1 Essay (rút gọn phân tích) + 1 FIB nếu còn thời gian; không ép học bù nhiều đề. Một đề mới mỗi ngày; sửa lại cùng đề không tính đề mới. Không giao Listening/Speaking, kể cả ngày cuối tuần. Nếu chủ động gửi WFD, phân tích ngữ pháp riêng.
 
-- Writing: chính tả 10 phút mỗi sáng, sửa lỗi ngữ pháp, dịch câu, phản xạ SVA và cấu trúc, viết đoạn PEEL, Essay và Summarize Written Text theo tiến độ. Chấm từng bài trước khi chuyển cấp.
-- Reading: APEUni Reading FIB, từ loại, collocation, giới từ, liên từ, hiểu văn cảnh; luyện thêm dạng Reading khác khi phù hợp. Ôn từng lỗi và kiểm tra lại.
-- Thứ bảy ưu tiên đề mới; chủ nhật ôn lỗi cũ và tổng kết. Giữ các lịch ôn chính tả đã lập. Các lịch Speaking/Listening chưa hoàn thành tạm dừng trong phạm vi hướng dẫn của gia sư.
+## Chu kỳ 14 ngày đầu
+- Ngày 1–3: tập chọn template và lập dàn ý có hướng dẫn; mỗi ngày một Essay mới, ưu tiên chủ đề quen thuộc nếu có trong bộ tủ.
+- Ngày 4–7: lần lượt phủ các dạng chưa luyện trong T01–T05 nếu có đề; thử tự lập dàn ý, được hỗ trợ sau khi thử. Ngày 7 vẫn làm một đề mới và tổng kết lỗi tái phạm.
+- Ngày 8–14: làm một đề mới/ngày; tự phân loại và viết 20 phút trước khi xem gợi ý, sau đó chữa. Ngày 14 tổng kết số đề đã làm, độ dài/thời gian và lỗi tái phạm. Không đặt số thứ tự đề giả; dùng ID/ảnh do người học cung cấp.
+- Sau 14 ngày: lặp chu kỳ theo chủ đề/dạng yếu (giáo dục, truyền thông, công nghệ, môi trường, công việc, xã hội... là nhóm ví dụ, không phải danh sách thật của APEUni). Có thể luyện SWT riêng nếu người học muốn; không thay quota Essay hằng ngày.
+- Reading hướng đến ≥80% blank đúng lượt đầu; Essay hướng đến ≥8/10 nội bộ, 200–300 từ, không tái phạm lỗi trọng tâm. Không suy ra điểm thi từ bài lẻ.
 
-## Lịch tham khảo trước khi thay đổi phạm vi
+## Cách bắt đầu buổi
+Đọc [tiến độ Writing](../02_Writing/Grammar_Progress.md), [lịch ôn](../05_Vocabulary/Review_Schedule.csv) và lịch ngày nếu có. Hỏi người học gửi 1 đề bộ tủ Essay đang có trên APEUni (hoặc chọn từ danh sách đã xác nhận); lấy đề Reading từ APEUni. Mỗi bài ghi rõ template và ý riêng. Không bịa ID hoặc đánh dấu đã làm trước.
 
-# Tuần mẫu · 22 giờ dự kiến
-Thứ hai đến thứ sáu học 07:30–08:00 và 20:00–21:40, nghỉ 20:40–20:50. Mỗi ngày nghe 30 phút, nói 40, viết 30, đọc 20.
-Thứ bảy và chủ nhật mỗi ngày học 08:00–11:00 và 14:00–17:00, có thể chia nhỏ để nghỉ. Mỗi ngày dành 110 phút nói, 105 phút viết, 75 phút nghe, 70 phút đọc. Thứ bảy ưu tiên đề mới. Chủ nhật làm lại lỗi cũ và tổng kết. Tuần có mock dùng thời lượng này để thi và chữa bài.
-
-Mỗi sáng ưu tiên 10 phút đầu buổi cho chính tả: ngày thường 07:30–07:40, cuối tuần 08:00–08:10, nằm trong thời lượng học hiện có. Đọc sổ lỗi và lịch ôn đến hạn; điều chỉnh phần còn lại theo tiến độ.
+Tài liệu: [bộ template](../02_Writing/Essay_Templates.md) · [quy trình lưu đề](../02_Writing/Essay_Bank/README.md) · [lịch tuần cũ lưu nguyên bản](Archive/Weekly_Schedule_Pre_Essay.md).
