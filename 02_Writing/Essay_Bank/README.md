@@ -17,4 +17,6 @@
 - Sửa lỗi: cụm sai → đúng | loại lỗi | lý do; tách câu đúng nhưng có cách tự nhiên hơn
 - Bài củng cố nhỏ và ngày ôn tiếp; trạng thái: chờ đề / đang học / đã viết / đã chấm / cần sửa / đạt mốc luyện.
 
-Từ 23/12/2026: đã nhận [Essay 01 — Climate Change](2026-12-23_Essay-01_Climate-Change.md) từ người học, chưa có ID APEUni; chờ bài viết. Không đánh dấu PEEL 6,5/8 trước đây là bài Essay hoàn chỉnh.
+Từ 23/12/2026: đã nhận [Essay 01 — Climate Change](2026-12-23_Essay-01_Climate-Change.md) từ người học, chưa có ID APEUni; lượt 1 đã chấm, cần sửa. Không đánh dấu PEEL 6,5/8 trước đây là bài Essay hoàn chỉnh.
+
+[Essay 02 — Formal Written Examinations](2026-12-23_Essay-02_Written-Examinations.md): bài mẫu 211 từ theo yêu cầu chủ động ngày 23/12; chưa có bài nộp.
