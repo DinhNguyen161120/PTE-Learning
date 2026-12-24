@@ -14,6 +14,7 @@
 | Mở bài & PEEL | paraphrase, thesis, giải thích, ví dụ cụ thể và hệ quả | Introduction Agree/Disagree đạt 4/4 ngày 17/12; Discuss Both Views và đề đồng phục cần củng cố; PEEL gần nhất 6,5/8, chưa đạt 7/8 theo thang cũ |
 
 ## Mốc gần nhất
+- 25/12: kiểm tra lại WE #5 (3 câu): 3/3 ngữ pháp và sát nghĩa, 2/3 đúng hoàn toàn do thiếu n trong governments. Đã sửa encourage + O + to V, more people, buses and trains, This can; environment viết đúng lần này. Help (to) V đều hợp lệ. Tiếp theo Body 1 (T01, PEEL) về giảm ùn tắc; chưa nộp Essay hoàn chỉnh.
 - 25/12: WE #5, dịch 4 câu theo dàn ý: 4/4 truyền đạt ý, 0/4 đúng hoàn toàn. Modal + V1 đúng; cần củng cố encourage + O + to V, more people, buses and trains, This vs Thus, cụm carbon emissions. Chính tả improve/environment; ôn sáng theo chu kỳ. Tiếp theo kiểm tra 3 câu rồi viết thân bài theo hai chuỗi ý. Chưa nộp Essay hoàn chỉnh.
 - 24/12: chuyển sang học ý tưởng (hai chuỗi PEEL/đề; bài mẫu để đối chiếu), đã nhận WE #5 Transportation Networks, T01; chưa nộp bài nên chưa chấm. Tiêu chí trọng tâm: modal + V1, fewer + N số nhiều, SVA. [Dàn ý](Essay_Bank/2026-12-24_APEUni-5.md).
 - 23/12: chính tả, số ít/số nhiều, từ vựng 9/9 theo IPA/nghĩa; không lỗi mới. Collocation 9/10 rồi 5/5; dịch 5 câu 1/5 sát nghĩa hoàn toàn, 3/5 ngữ pháp; kiểm tra lại 2/4, rồi 0/2 toàn câu (2/2 cấu trúc), cuối cùng số nhiều 3/3. Không quy đổi các kết quả này thành điểm PTE.
