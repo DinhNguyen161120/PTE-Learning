@@ -1,7 +1,7 @@
 # Bộ template PTE Write Essay (v1 · 23/12/2026)
 Mục tiêu: Overall 62, từng kỹ năng ≥54. Dùng khung linh hoạt, tự viết nội dung theo đề; không chép một bài chung hoặc nhồi template để đủ từ.
 
-Theo [Pearson — Write Essay](https://www.pearsonpte.com/pte-academic/test-format/speaking-writing/), bài thi dài 200–300 từ, 20 phút. Mục tiêu mới theo yêu cầu người học: bài mẫu ngắn 210–220 từ để học thuộc theo từng đề; ưu tiên câu ngắn, từ dễ nhớ, đủ luận điểm và ví dụ. Phân bổ linh hoạt khoảng 30–40 từ mở bài, 60–75 từ mỗi thân, 35–45 từ kết; kiểm tra tổng thực tế để không dưới 200 từ. Khi thực hành có thể viết dài hơn trong giới hạn 200–300 từ nếu cần trả lời đầy đủ. Bố cục gợi ý: 4 đoạn; không phải yêu cầu bắt buộc. Dành 2–3 phút lập dàn ý, 14–15 phút viết, 2–3 phút rà soát trong 20 phút luyện độc lập.
+Theo [Pearson — Write Essay](https://www.pearsonpte.com/pte-academic/test-format/speaking-writing/), bài thi dài 200–300 từ, 20 phút. Từ 24/12, học ý tưởng thay vì học thuộc cả bài. Gộp thành ba khung học: Opinion (T01), hai phía/ưu nhược (T02/T03), vấn đề/giải pháp hoặc hai câu hỏi (T04/T05); giữ nguyên mã cũ. Mỗi đề học hai chuỗi ý PEEL và 5–8 cụm từ; ưu tiên tự viết 210–225 từ, câu ngắn, đủ luận điểm và ví dụ. Bài mẫu dùng đối chiếu sau tự viết. Phân bổ linh hoạt khoảng 30–40 từ mở bài, 60–75 từ mỗi thân, 35–45 từ kết; kiểm tra tổng thực tế để không dưới 200 từ. Khi thực hành có thể viết dài hơn trong giới hạn 200–300 từ nếu cần trả lời đầy đủ. Bố cục gợi ý: 4 đoạn; không phải yêu cầu bắt buộc. Dành 2–3 phút lập dàn ý, 14–15 phút viết, 2–3 phút rà soát trong 20 phút luyện độc lập.
 
 ## Chọn template theo câu hỏi, không theo chủ đề
 
