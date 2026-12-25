@@ -11,9 +11,10 @@
 | Từ loại & cấu trúc | have difficulty + V-ing; make it difficult for someone to V | Đúng câu khung 4/4 và câu mới; đã từng nhầm difficulty/difficult |
 | Collocation | concentrate on; lead to + N/V-ing; turn out to be; follow instructions; submit ... to | 23/12 chọn 9/10, điền không lựa chọn 5/5; cần vận dụng |
 | Chính tả | performance, lessons, assignments, one, working, environments và từ đến hạn | Dùng sổ chính tả và kiểm tra sáng; không xem dạng số là lỗi chính tả |
-| Mở bài & PEEL | paraphrase, thesis, giải thích, ví dụ cụ thể và hệ quả | Introduction Agree/Disagree đạt 4/4 ngày 17/12; Discuss Both Views và đề đồng phục cần củng cố; WE #5 Body 1 lần đầu 6/8 với dàn ý có hướng dẫn; chưa đạt 7/8 |
+| Mở bài & PEEL | paraphrase, thesis, giải thích, ví dụ cụ thể và hệ quả | Introduction Agree/Disagree đạt 4/4 ngày 17/12; Discuss Both Views và đề đồng phục cần củng cố; WE #5 Body 1 và Body 2 lần đầu đều 6/8 với dàn ý có hướng dẫn; chưa đạt 7/8 |
 
 ## Mốc gần nhất
+- 25/12: WE #5 Body 2 PEEL lượt 1, 47 từ, có dàn ý và khung câu: 6/8 (Point 2; Explanation 1; Example 1,5; Link 1,5), 4/4 ý; 1/4 câu đúng hoàn toàn. Tái phạm This vs Thus; cần ôn use less fuel / reduce fuel consumption và instead of + V-ing. Chính tả comsumption → consumption; carban → carbon. Củng cố 3 câu rồi viết mở/kết và Essay hoàn chỉnh; chưa chấm Essay.
 - 25/12: củng cố Body 1 WE #5: 2/2 câu đúng hoàn toàn; encourage + O + to V và there will be + fewer + N số nhiều đều đúng. Không lỗi chính tả mới. Chuyển sang Body 2 về giảm khí thải; giữ lịch ôn và kiểm tra vận dụng khi tự viết Essay.
 - 25/12: WE #5 Body 1 PEEL lượt 1, 44 từ, có dàn ý và khung câu: 6/8 (P 1,5; Explanation 2; Example 1,5; Link 1), bám đủ 4 ý; 1/4 câu đúng hoàn toàn. Tái phạm encourage + O + to V; câu cuối thiếu động từ chính (there will be); can viết thành con (chính tả/đánh máy). Viết đúng governments, fewer private cars; kiểm tra 2 câu rồi chuyển Body 2. Chưa nộp Essay hoàn chỉnh.
 - 25/12: kiểm tra lại WE #5 (3 câu): 3/3 ngữ pháp và sát nghĩa, 2/3 đúng hoàn toàn do thiếu n trong governments. Đã sửa encourage + O + to V, more people, buses and trains, This can; environment viết đúng lần này. Help (to) V đều hợp lệ. Tiếp theo Body 1 (T01, PEEL) về giảm ùn tắc; chưa nộp Essay hoàn chỉnh.
