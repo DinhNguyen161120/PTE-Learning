@@ -11,9 +11,10 @@
 | Từ loại & cấu trúc | have difficulty + V-ing; make it difficult for someone to V | Đúng câu khung 4/4 và câu mới; đã từng nhầm difficulty/difficult |
 | Collocation | concentrate on; lead to + N/V-ing; turn out to be; follow instructions; submit ... to | 23/12 chọn 9/10, điền không lựa chọn 5/5; cần vận dụng |
 | Chính tả | performance, lessons, assignments, one, working, environments và từ đến hạn | Dùng sổ chính tả và kiểm tra sáng; không xem dạng số là lỗi chính tả |
-| Mở bài & PEEL | paraphrase, thesis, giải thích, ví dụ cụ thể và hệ quả | Introduction Agree/Disagree đạt 4/4 ngày 17/12; Discuss Both Views và đề đồng phục cần củng cố; PEEL gần nhất 6,5/8, chưa đạt 7/8 theo thang cũ |
+| Mở bài & PEEL | paraphrase, thesis, giải thích, ví dụ cụ thể và hệ quả | Introduction Agree/Disagree đạt 4/4 ngày 17/12; Discuss Both Views và đề đồng phục cần củng cố; WE #5 Body 1 lần đầu 6/8 với dàn ý có hướng dẫn; chưa đạt 7/8 |
 
 ## Mốc gần nhất
+- 25/12: WE #5 Body 1 PEEL lượt 1, 44 từ, có dàn ý và khung câu: 6/8 (P 1,5; Explanation 2; Example 1,5; Link 1), bám đủ 4 ý; 1/4 câu đúng hoàn toàn. Tái phạm encourage + O + to V; câu cuối thiếu động từ chính (there will be); can viết thành con (chính tả/đánh máy). Viết đúng governments, fewer private cars; kiểm tra 2 câu rồi chuyển Body 2. Chưa nộp Essay hoàn chỉnh.
 - 25/12: kiểm tra lại WE #5 (3 câu): 3/3 ngữ pháp và sát nghĩa, 2/3 đúng hoàn toàn do thiếu n trong governments. Đã sửa encourage + O + to V, more people, buses and trains, This can; environment viết đúng lần này. Help (to) V đều hợp lệ. Tiếp theo Body 1 (T01, PEEL) về giảm ùn tắc; chưa nộp Essay hoàn chỉnh.
 - 25/12: WE #5, dịch 4 câu theo dàn ý: 4/4 truyền đạt ý, 0/4 đúng hoàn toàn. Modal + V1 đúng; cần củng cố encourage + O + to V, more people, buses and trains, This vs Thus, cụm carbon emissions. Chính tả improve/environment; ôn sáng theo chu kỳ. Tiếp theo kiểm tra 3 câu rồi viết thân bài theo hai chuỗi ý. Chưa nộp Essay hoàn chỉnh.
 - 24/12: chuyển sang học ý tưởng (hai chuỗi PEEL/đề; bài mẫu để đối chiếu), đã nhận WE #5 Transportation Networks, T01; chưa nộp bài nên chưa chấm. Tiêu chí trọng tâm: modal + V1, fewer + N số nhiều, SVA. [Dàn ý](Essay_Bank/2026-12-24_APEUni-5.md).
