@@ -14,6 +14,7 @@
 | Mở bài & PEEL | paraphrase, thesis, giải thích, ví dụ cụ thể và hệ quả | Introduction Agree/Disagree đạt 4/4 ngày 17/12; Discuss Both Views và đề đồng phục cần củng cố; WE #5 Body 1 và Body 2 lần đầu đều 6/8 với dàn ý có hướng dẫn; chưa đạt 7/8 |
 
 ## Mốc gần nhất
+- 29/12 – WE #5 mở rộng Body 2 đạt 2/3 ngữ pháp và 1/3 đúng cả ngữ pháp lẫn ý chính. Luyện lại people who … can và spend money on bằng hai câu mới.
 - 29/12 – WE #5 củng cố lượt 2 sau hướng dẫn đạt 5/5 về thể chủ động và bị động. Ôn lại 30/12 bằng câu mới. Tiếp theo mở rộng thân bài 2 bằng ví dụ về chi phí đi lại.
 - 29/12 – WE #5 dịch củng cố 2/3. Đúng Improving … helps và lead to people driving. Tiếp theo luyện bị động tương lai vì vẫn thiếu be.
 - 29/12 – WE #5 T01 lượt 1 đủ 4 đoạn, 167 từ, 5.5/10 nội bộ. Đã dùng đúng instead of building và fuel consumption. Cần luyện lead to + V-ing, chủ ngữ V-ing số ít, bị động sau will. Tiếp theo sửa 3 câu rồi thêm ví dụ và so sánh với xây đường. [Chi tiết](Essay_Bank/2026-12-24_APEUni-5.md).
