@@ -22,3 +22,5 @@ Từ 23/12/2026: đã nhận [Essay 01 — Climate Change](2026-12-23_Essay-01_C
 [Essay 02 — Formal Written Examinations](2026-12-23_Essay-02_Written-Examinations.md): bài mẫu 211 từ theo yêu cầu chủ động ngày 23/12; chưa có bài nộp.
 
 Từ 24/12/2026: chuyển sang học ý tưởng theo nhóm chủ đề, hai chuỗi PEEL mỗi đề. Giữ mã T01–T05 nhưng gom thành ba khung học. [WE #5 — Transportation Networks](2026-12-24_APEUni-5.md): đã nhận đề và chuẩn bị dàn ý, chưa có bài nộp.
+
+29/12/2026 – WE #5 đã nộp lượt 1 (167 từ), 5.5/10 nội bộ. Cần sửa và bổ sung ví dụ.
