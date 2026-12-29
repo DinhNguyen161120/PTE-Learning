@@ -1,4 +1,4 @@
-# Writing — Tiến độ ngữ pháp hiện tại (25/12/2026)
+# Writing — Tiến độ ngữ pháp hiện tại (29/12/2026)
 Đã chuyển sang lộ trình **mỗi ngày một Essay APEUni**: [template](Essay_Templates.md) · [hồ sơ đề](Essay_Bank/README.md) · [điểm Essay](Essay_Bank/Essay_Progress.csv). Học ngữ pháp qua bài thật và củng cố ngắn sau khi chấm. Không xóa kết quả cũ.
 
 ## Trọng tâm còn cần vận dụng tự viết
@@ -14,6 +14,7 @@
 | Mở bài & PEEL | paraphrase, thesis, giải thích, ví dụ cụ thể và hệ quả | Introduction Agree/Disagree đạt 4/4 ngày 17/12; Discuss Both Views và đề đồng phục cần củng cố; WE #5 Body 1 và Body 2 lần đầu đều 6/8 với dàn ý có hướng dẫn; chưa đạt 7/8 |
 
 ## Mốc gần nhất
+- 29/12 – WE #5 T01 lượt 1 đủ 4 đoạn, 167 từ, 5.5/10 nội bộ. Đã dùng đúng instead of building và fuel consumption. Cần luyện lead to + V-ing, chủ ngữ V-ing số ít, bị động sau will. Tiếp theo sửa 3 câu rồi thêm ví dụ và so sánh với xây đường. [Chi tiết](Essay_Bank/2026-12-24_APEUni-5.md).
 - 25/12: WE #5 mở bài 3,5/4 và kết bài 4/4 (có hướng dẫn). Lập trường và hai ý nhất quán; 3/4 câu đúng hoàn toàn. Tái phạm instead of + V-ing ở mở bài; rather than + V1 song song đúng ở kết bài. Không lỗi chính tả mới. Tiếp theo tự viết Essay hoàn chỉnh 200–300 từ (mục tiêu 210–225) trong 20 phút; chưa nộp bài hoàn chỉnh.
 - 25/12: kiểm tra lại Body 2 WE #5: 2/2 ngữ pháp và sát nghĩa; câu 1 cần viết hoa Buses đầu câu (1/2 hoàn toàn đúng nếu tính định dạng). Đã sửa fuel consumption; take the train; instead of driving. Không lỗi chính tả từ vựng mới; chuyển mở/kết T01. Chưa nộp Essay hoàn chỉnh.
 - 25/12: củng cố Body 2 WE #5: 1/3 câu đúng hoàn toàn; 3/3 ý hiểu được. Đã sửa This is because và chính tả carbon; consumption viết đúng gốc nhưng thừa s (dạng danh từ không đếm được); ride train thiếu mạo từ. Instead of + N hợp lệ; cần kiểm tra instead of + V-ing. Không thêm lỗi chính tả mới. Kiểm tra 2 câu rồi luyện mở/kết T01.
