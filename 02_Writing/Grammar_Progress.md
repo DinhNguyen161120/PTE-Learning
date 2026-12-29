@@ -14,6 +14,7 @@
 | Mở bài & PEEL | paraphrase, thesis, giải thích, ví dụ cụ thể và hệ quả | Introduction Agree/Disagree đạt 4/4 ngày 17/12; Discuss Both Views và đề đồng phục cần củng cố; WE #5 Body 1 và Body 2 lần đầu đều 6/8 với dàn ý có hướng dẫn; chưa đạt 7/8 |
 
 ## Mốc gần nhất
+- 29/12 – WE #5 dịch củng cố 2/3. Đúng Improving … helps và lead to people driving. Tiếp theo luyện bị động tương lai vì vẫn thiếu be.
 - 29/12 – WE #5 T01 lượt 1 đủ 4 đoạn, 167 từ, 5.5/10 nội bộ. Đã dùng đúng instead of building và fuel consumption. Cần luyện lead to + V-ing, chủ ngữ V-ing số ít, bị động sau will. Tiếp theo sửa 3 câu rồi thêm ví dụ và so sánh với xây đường. [Chi tiết](Essay_Bank/2026-12-24_APEUni-5.md).
 - 25/12: WE #5 mở bài 3,5/4 và kết bài 4/4 (có hướng dẫn). Lập trường và hai ý nhất quán; 3/4 câu đúng hoàn toàn. Tái phạm instead of + V-ing ở mở bài; rather than + V1 song song đúng ở kết bài. Không lỗi chính tả mới. Tiếp theo tự viết Essay hoàn chỉnh 200–300 từ (mục tiêu 210–225) trong 20 phút; chưa nộp bài hoàn chỉnh.
 - 25/12: kiểm tra lại Body 2 WE #5: 2/2 ngữ pháp và sát nghĩa; câu 1 cần viết hoa Buses đầu câu (1/2 hoàn toàn đúng nếu tính định dạng). Đã sửa fuel consumption; take the train; instead of driving. Không lỗi chính tả từ vựng mới; chuyển mở/kết T01. Chưa nộp Essay hoàn chỉnh.
