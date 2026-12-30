@@ -1,4 +1,4 @@
-# Writing — Tiến độ ngữ pháp hiện tại (29/12/2026)
+# Writing — Tiến độ ngữ pháp hiện tại (30/12/2026)
 Đã chuyển sang lộ trình **mỗi ngày một Essay APEUni**: [template](Essay_Templates.md) · [hồ sơ đề](Essay_Bank/README.md) · [điểm Essay](Essay_Bank/Essay_Progress.csv). Học ngữ pháp qua bài thật và củng cố ngắn sau khi chấm. Không xóa kết quả cũ.
 
 ## Trọng tâm còn cần vận dụng tự viết
@@ -14,6 +14,7 @@
 | Mở bài & PEEL | paraphrase, thesis, giải thích, ví dụ cụ thể và hệ quả | Introduction Agree/Disagree đạt 4/4 ngày 17/12; Discuss Both Views và đề đồng phục cần củng cố; WE #5 Body 1 và Body 2 lần đầu đều 6/8 với dàn ý có hướng dẫn; chưa đạt 7/8 |
 
 ## Mốc gần nhất
+- 30/12 – WE #5 mệnh đề quan hệ 1/2. Đã dùng who cả hai câu. Luyện bỏ đại từ thừa sau cụm chủ ngữ và dùng save/spend money on.
 - 29/12 – WE #5 mở rộng Body 2 đạt 2/3 ngữ pháp và 1/3 đúng cả ngữ pháp lẫn ý chính. Luyện lại people who … can và spend money on bằng hai câu mới.
 - 29/12 – WE #5 củng cố lượt 2 sau hướng dẫn đạt 5/5 về thể chủ động và bị động. Ôn lại 30/12 bằng câu mới. Tiếp theo mở rộng thân bài 2 bằng ví dụ về chi phí đi lại.
 - 29/12 – WE #5 dịch củng cố 2/3. Đúng Improving … helps và lead to people driving. Tiếp theo luyện bị động tương lai vì vẫn thiếu be.
