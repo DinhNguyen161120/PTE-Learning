@@ -14,6 +14,7 @@
 | Mở bài & PEEL | paraphrase, thesis, giải thích, ví dụ cụ thể và hệ quả | Introduction Agree/Disagree đạt 4/4 ngày 17/12; Discuss Both Views và đề đồng phục cần củng cố; WE #5 Body 1 và Body 2 lần đầu đều 6/8 với dàn ý có hướng dẫn; chưa đạt 7/8 |
 
 ## Mốc gần nhất
+- 30/12 – WE #5 lượt 2 đúng People who … can 2/2 và đã dùng đúng spend money on. Cần ôn by bus và save money on fuel cùng cách dùng public transport nói chung.
 - 30/12 – WE #5 mệnh đề quan hệ 1/2. Đã dùng who cả hai câu. Luyện bỏ đại từ thừa sau cụm chủ ngữ và dùng save/spend money on.
 - 29/12 – WE #5 mở rộng Body 2 đạt 2/3 ngữ pháp và 1/3 đúng cả ngữ pháp lẫn ý chính. Luyện lại people who … can và spend money on bằng hai câu mới.
 - 29/12 – WE #5 củng cố lượt 2 sau hướng dẫn đạt 5/5 về thể chủ động và bị động. Ôn lại 30/12 bằng câu mới. Tiếp theo mở rộng thân bài 2 bằng ví dụ về chi phí đi lại.
